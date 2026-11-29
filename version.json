@@ -1,6 +1,6 @@
 {
     "version": "1.3.5",
-    "build_time": 1795917375,
+    "build_time": 1795941867,
     "message": "fix lỗi treo adb",
     "files": {
         "background.jpg": "d832273555cf2e3513c69cb6a3f52e22",
@@ -687,7 +687,7 @@
         "_internal/scripts/muanctao_friend_sx_tra_tao.pyd": "c213806fcec9985fe1d8918885ab43d9",
         "_internal/scripts/muantao_ban_sx_ttao_540tra.pyd": "03398d90e0c3cbaa0b62c900e35cb535",
         "_internal/scripts/mua_8o_nha_ban.pyd": "7261e1ca7a3ea76a6e29612b8dee8cfc",
-        "_internal/scripts/mua_ban_vp_nha_ban.pyd": "df021176d403176eaf324f2c6ea89a3d",
+        "_internal/scripts/mua_ban_vp_nha_ban.pyd": "e20579ea886d5a8d03d09955e696e952",
         "_internal/scripts/mua_cayhong_sx_hongsay.pyd": "de0679a9e3fd402e2ccf3a779fc485fb",
         "_internal/scripts/mua_cayhong_sx_vaido.pyd": "b9acd31ec3114ca1523813ff58c59eff",
         "_internal/scripts/mua_hongsay_sx_trahh_9.pyd": "ac499bc354c388611f19085b625b5eb9",
