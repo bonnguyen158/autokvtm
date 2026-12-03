@@ -1,6 +1,6 @@
 {
     "version": "1.3.5",
-    "build_time": 1796263213,
+    "build_time": 1796266261,
     "message": "Fix lỗi adb",
     "files": {
         "background.jpg": "d832273555cf2e3513c69cb6a3f52e22",
@@ -693,7 +693,7 @@
         "_internal/scripts/mua_hongsay_sx_trahh_9.pyd": "ac499bc354c388611f19085b625b5eb9",
         "_internal/scripts/mua_ncchanh_ban_sx_vai_xl.pyd": "5993c75742a75ee71877b11889de92ee",
         "_internal/scripts/mua_nctao_friend_sx_vai_vang.pyd": "d0d944aef8518fc3032e7e98b10a2a4e",
-        "_internal/scripts/nchanh9_oaisay8.pyd": "a65d14e03348accf1dbae5341ae72f2e",
+        "_internal/scripts/nchanh9_oaisay8.pyd": "e66dcf6a290278ed6e0fbac7cfba5ba9",
         "_internal/scripts/nhh_9_vaixl_9.pyd": "72a9b06411978425aa5d3182c3549e63",
         "_internal/scripts/nhoai_9_vaixl_9.pyd": "668da35433c52e82058bb0e944aaafa8",
         "_internal/scripts/ntao6_oaisay6.pyd": "bd70669eeaa409aab0e08ce85dd419a4",
