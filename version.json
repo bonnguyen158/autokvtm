@@ -1,6 +1,6 @@
 {
     "version": "1.3.6",
-    "build_time": 1796436235,
+    "build_time": 1796440040,
     "message": "Thêm bật các tùy chọn bổ sung khi acc đang chạy (click chuột phải vào ldplayer đang chạy)",
     "files": {
         "background.jpg": "d832273555cf2e3513c69cb6a3f52e22",
@@ -790,7 +790,7 @@
         "_internal/scripts/gui/pages/placeholder_page.pyd": "93ce0a08d3eeb5c0534684e9d8e47f05",
         "_internal/scripts/gui/pages/shop_page.pyd": "7ed54ee6a3bcbc307cf74ac9f612f066",
         "_internal/scripts/gui/pages/support_page.pyd": "318d08e05d9b417cad5e8fd05b51a78f",
-        "_internal/scripts/gui/pages/tools_page.pyd": "57bec46600563e7cd0828dca54a2de7c",
+        "_internal/scripts/gui/pages/tools_page.pyd": "8c30166a2e1968810db990888c08ea0f",
         "_internal/scripts/gui/pages/update_page.pyd": "0689d2b7ef3249803bb506ea2fe26bf4",
         "_internal/scripts/gui/pages/__init__.py": "cbd61d0f2dc2ed227541c8119499463e",
         "_internal/scripts/web/index.html": "d4c918aaf06d2a795d140bcc5836c4ef"
