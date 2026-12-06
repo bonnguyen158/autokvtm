@@ -1,6 +1,6 @@
 {
     "version": "1.3.6",
-    "build_time": 1796573185,
+    "build_time": 1796598506,
     "message": "San va nang cap chau: them bat/tat dung KC mua nguyen lieu thieu (tinh tong KC), dem chau tat ca tang may & nang truc tiep chau cuoi tai cho; xoa file backup khong dung",
     "files": {
         "background.jpg": "d832273555cf2e3513c69cb6a3f52e22",
@@ -772,8 +772,8 @@
         "_internal/scripts/core/__init__.py": "c38af78520faba187feade22ed929376",
         "_internal/scripts/gui/main_window.pyd": "db7d10ff6c5e91450aebe8b9ab7507e9",
         "_internal/scripts/gui/__init__.py": "c38af78520faba187feade22ed929376",
-        "_internal/scripts/gui/components/config_modal.pyd": "200f02c040e3c095694dc1088427ac1c",
-        "_internal/scripts/gui/components/custom_settings_modal.pyd": "39294ce39128a4119bb6e17b2d5136f5",
+        "_internal/scripts/gui/components/config_modal.pyd": "4367426ba49383d8c3625e5062f09165",
+        "_internal/scripts/gui/components/custom_settings_modal.pyd": "ab7509e5210f3ec6d2e835e9541da2e2",
         "_internal/scripts/gui/components/devtool_modal.pyd": "d58d78b1ada17083601efe038fe43293",
         "_internal/scripts/gui/components/log_viewer.pyd": "d2332b80220d870f0bde424db41e61c0",
         "_internal/scripts/gui/components/manage_hidden_modal.pyd": "aad1fcd992f16d54a2ba975e013f87c3",
@@ -784,7 +784,7 @@
         "_internal/scripts/gui/components/title_bar.pyd": "9c11843bb77b47ca2095b098062a3aed",
         "_internal/scripts/gui/components/__init__.py": "cbd61d0f2dc2ed227541c8119499463e",
         "_internal/scripts/gui/pages/account_page.pyd": "33b179153923d573239c77083ce298c3",
-        "_internal/scripts/gui/pages/control_page.pyd": "4c00bc2c9ff5d4e0b57f1cf3e41cba6f",
+        "_internal/scripts/gui/pages/control_page.pyd": "250b6b701bef9507fefecb63d17c5832",
         "_internal/scripts/gui/pages/custom_page.pyd": "5a2c76b02b8bab17d629c0b90527fc10",
         "_internal/scripts/gui/pages/home_page.pyd": "d44fe617f039bef32f7547b89aae3331",
         "_internal/scripts/gui/pages/notify_page.pyd": "0b386f83f8d6be685e9d2f1e1c934acb",
