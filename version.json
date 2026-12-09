@@ -1,8 +1,8 @@
 {
-    "version": "1.3.9",
-    "build_time": 1796789899,
+    "version": "1.3.10",
+    "build_time": 1796792534,
     "channel": "v2",
-    "message": "Nâng cấp xác thực chữ ký số toàn vẹn tệp hệ thống khi khởi chạy và tối ưu đồng bộ cầu nối giả lập tự động.",
+    "message": "Fix lỗi tránh xóa kc các vp đang có quảng cáo\nFix lỗi treo giao diện hướng dẫn khi tắt sản xuất cám",
     "runtime_pack": {
         "runtime_id": "e732dda2f41e0a7ff698d5b1",
         "min_runtime_id": "",
@@ -29,7 +29,7 @@
         "_internal/scripts/core/auth_gui.pyd": "5c1495c96a15ba7211564f30aff9cb2c",
         "_internal/scripts/core/bot_core.pyd": "e02817354e29cc6c9654a89569a93753",
         "_internal/scripts/core/brand_migrator.pyd": "907483eaed5da5ced8c1aeca83843c7f",
-        "_internal/scripts/core/cam_manager.pyd": "f70be4f6c01b601e6cf81365caea600d",
+        "_internal/scripts/core/cam_manager.pyd": "aafcab970f86f8e4784d432d384c9dde",
         "_internal/scripts/core/config_manager.pyd": "8548d76f73aa79b66cb4b8a7e07d979c",
         "_internal/scripts/core/crash_recovery.pyd": "3165024754bf8d60a32c189b831fc83e",
         "_internal/scripts/core/dao_mo_manager.pyd": "e12dc1d9fc2756e32c85b51ac902ebc5",
@@ -824,7 +824,7 @@
         "_internal/scripts/core/auth_gui.pyd": "ab6fdefbed40b7f88f5f16ac697724a32d9b473bfe55d269ce0ef40ca44e3395",
         "_internal/scripts/core/bot_core.pyd": "14feaf621bb9569bcecee2659fd047b2200124e92c5e51f05484e6abe79e3ba2",
         "_internal/scripts/core/brand_migrator.pyd": "bfa140437bf8f1974b127a8582f7da7f4254f969a607b4711be94cd219bdd76d",
-        "_internal/scripts/core/cam_manager.pyd": "7a022820ffa099a5c86bbdfa8ec25634d95dc53fa23fecb2357c00172620ba51",
+        "_internal/scripts/core/cam_manager.pyd": "f2a463547551537073ab3277510d3e1ec4036dfc3be39ddcb9daf722d0e4899d",
         "_internal/scripts/core/config_manager.pyd": "e0a8d074e0f1db0f53cdd40f3fcce38a2ff21c528e831a870d0476f498a0dcae",
         "_internal/scripts/core/crash_recovery.pyd": "c3a8e36bed19d43015143814a0960a85820cd7657a3bd6a831237ac408afb8d3",
         "_internal/scripts/core/dao_mo_manager.pyd": "98b38c9e5cc59ed05371f3bbac9ef1a89bda0a052f24f5a32d1f044922c2f4ec",
@@ -1607,5 +1607,5 @@
         "pic/xuong_nhachinh.png": "c327c2f48ba5545c514f901686969fbacd04b725cde60e43adbedf9789f89a17",
         "pic/yes_ban_tom.png": "007bd95fe6c29155e4f11a3ffa3aa551dd1319b48811ffb1589e96d71f3bed48"
     },
-    "release_sig": "aed4926c1f0fafe1beb3151a0640ed19028a0c77a7def5ad8eac118c6e20de95ac398245204c556e1f1db6bd2fc72d09ed97970d6f9a9564a5e2502473129605"
+    "release_sig": "d53529cf79b75f37831b8ebadb3dea54050b2956bc2db18ce14f4d5816f0808f2e2ed0e840302376d272afce5e9b54a81d0f42724c013833e7e02d86e1d8ff03"
 }
