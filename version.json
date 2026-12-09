@@ -1,6 +1,6 @@
 {
     "version": "1.3.11",
-    "build_time": 1796799605,
+    "build_time": 1796804784,
     "channel": "v2",
     "message": "Tự động Giao Cú: thêm chế độ chạy theo nhiệm vụ Nông Hội (tự canh và nhận NV Giao Đơn Hàng Thường, giao đủ đơn thì ngưng rồi nhận tiếp)",
     "runtime_pack": {
@@ -67,7 +67,16 @@
         "_internal/scripts/giao_xe_bo.pyd": "4f1ae2b78779fad1f4568975861d77b9",
         "_internal/scripts/gui/__init__.py": "cbd61d0f2dc2ed227541c8119499463e",
         "_internal/scripts/gui/components/__init__.py": "cbd61d0f2dc2ed227541c8119499463e",
-        "_internal/scripts/gui/components/config_modal.pyd": "82bf580bea710b9c328a14503dd8807d",
+        "_internal/scripts/gui/components/config_modal.pyd": "1a54864cf1081820b127cb7289a525c8",
+        "_internal/scripts/gui/components/config_modal_delivery.pyd": "ae84e24a4d185aec0dac589450361fa0",
+        "_internal/scripts/gui/components/config_modal_dialogs_bg.pyd": "ab6d0bad279be3b6f556e69ffb54427f",
+        "_internal/scripts/gui/components/config_modal_dialogs_extra.pyd": "1832ae417cbf32f2eb00c4b2064d6fe3",
+        "_internal/scripts/gui/components/config_modal_dialogs_picker.pyd": "c7001ec7e2c2df9f9b4a141bc5aebc56",
+        "_internal/scripts/gui/components/config_modal_dialogs_shop.pyd": "a07ec736e5099f527c9f5208cc7445d2",
+        "_internal/scripts/gui/components/config_modal_farm_panels.pyd": "1a80dd144d55e6156cdac8370bfa48c8",
+        "_internal/scripts/gui/components/config_modal_guild_panels.pyd": "e2021109837da01e4f8aed889d25ca7f",
+        "_internal/scripts/gui/components/config_modal_shared.pyd": "ae0ad4b30a7a278608ff452737df151d",
+        "_internal/scripts/gui/components/config_modal_trade_panels.pyd": "e90e026f2a82e7fd4078a78dbe451259",
         "_internal/scripts/gui/components/custom_settings_modal.pyd": "b5f2d03d08c07cf5e571bbbbe3adf9e1",
         "_internal/scripts/gui/components/devtool_modal.pyd": "abc7557165c1d63b2270e7860b27372f",
         "_internal/scripts/gui/components/log_viewer.pyd": "5d83994210cc73dd83fbe1075220a60d",
@@ -862,7 +871,16 @@
         "_internal/scripts/giao_xe_bo.pyd": "00bd42272a5e2ae079bcb8908aa8051f236c192bca04644f7ad0a24c9ecf5be1",
         "_internal/scripts/gui/__init__.py": "65ceefdc983812869a9bb6845cc69e3989fb4e1c171404798bb5a97485faaf2a",
         "_internal/scripts/gui/components/__init__.py": "65ceefdc983812869a9bb6845cc69e3989fb4e1c171404798bb5a97485faaf2a",
-        "_internal/scripts/gui/components/config_modal.pyd": "4853411bed8832f63dc56080eeb4c6a97c4d2062148b1abdec010780c3fd6cac",
+        "_internal/scripts/gui/components/config_modal.pyd": "7b6a225156e9be772700d580930ad140280ba5baf0bda50b30b4ab18926d56d6",
+        "_internal/scripts/gui/components/config_modal_delivery.pyd": "323d16cb6b639fec4f4e6b9bfdfe3c576283a99cb5aa1e02c39daf417818c14f",
+        "_internal/scripts/gui/components/config_modal_dialogs_bg.pyd": "c5365479614d01f374fb99f2b5f6262bfff875c3b1a7a6a6f05006f173b6aea4",
+        "_internal/scripts/gui/components/config_modal_dialogs_extra.pyd": "8a1e711b423c64d2bcb8b7a2f7b84f7a9e0baed224e18e8e11e7c7d3d0a83391",
+        "_internal/scripts/gui/components/config_modal_dialogs_picker.pyd": "f40f893135bb316168dbb613f83ea12eda523ce5c56aef6a46313d2678674fdd",
+        "_internal/scripts/gui/components/config_modal_dialogs_shop.pyd": "fb1ebc1535a5de6756bd2ee00ed147d04676ef443b584785c0b913d356d027fb",
+        "_internal/scripts/gui/components/config_modal_farm_panels.pyd": "98a19547a113db5065949d65511066dc36f343f2d595848b56445a6e0c81494f",
+        "_internal/scripts/gui/components/config_modal_guild_panels.pyd": "e26e8a7b79521eef7f1766680944cec2d657a5ebe10bb0556a6f0e7831f23ef6",
+        "_internal/scripts/gui/components/config_modal_shared.pyd": "6f50762c3e7f668a4b488c11b72f704868315070d1178a026508007f6441373f",
+        "_internal/scripts/gui/components/config_modal_trade_panels.pyd": "49dba69016ac0abed145f0d80895c1b26ef6815aa5cec776fb4852030acf8cf0",
         "_internal/scripts/gui/components/custom_settings_modal.pyd": "ab702c6d9011365237cd0da9561d199bab334a0ee27deda9c2aba4cc4e89af84",
         "_internal/scripts/gui/components/devtool_modal.pyd": "8b4707a8e85ab3e878ec266901f6ce44d61ad6fdb9d9ea046b4fe72e2e47f768",
         "_internal/scripts/gui/components/log_viewer.pyd": "c07eeb0bdcf93aa632f55e8c85bc2dcced50d8c14c0c52ec83d02f3ec617695f",
@@ -1607,5 +1625,5 @@
         "pic/xuong_nhachinh.png": "c327c2f48ba5545c514f901686969fbacd04b725cde60e43adbedf9789f89a17",
         "pic/yes_ban_tom.png": "007bd95fe6c29155e4f11a3ffa3aa551dd1319b48811ffb1589e96d71f3bed48"
     },
-    "release_sig": "479c619af17db1fe18fe21d3cab223d62189d43751111e5a4449173db1a73c037706bd7ea7bdd05048cd87a010d30612ce8d2127e8476224a8b5264811fcb101"
+    "release_sig": "7cd35c77cd157a393b0eaaa9e00df00cdcfff237c74fe30ba580e398390ac37578a54c9e908ecb09f0f35c0d49149461eebe74079c63e1c322cfc21f7b115907"
 }
