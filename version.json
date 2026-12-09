@@ -1,8 +1,8 @@
 {
-    "version": "1.3.11",
-    "build_time": 1796811989,
+    "version": "1.3.12",
+    "build_time": 1796816599,
     "channel": "v2",
-    "message": "Tự động Giao Cú: thêm chế độ chạy theo nhiệm vụ Nông Hội (tự canh và nhận NV Giao Đơn Hàng Thường, giao đủ đơn thì ngưng rồi nhận tiếp)",
+    "message": "- Sửa lỗi chờ nhầm thời gian trồng cây quá lâu khi vừa gieo hạt và tự cập nhật giờ cây chín trong lúc chờ ở nhà chính\n- Tối ưu tự khởi động lại giả lập nhanh hơn khi kết nối bị treo lúc mới mở\n- Không mở quầy hàng khi không có vật phẩm đủ điều kiện bán, sửa lỗi hiển thị chữ hộp thoại thông báo và tối ưu chờ reset giới hạn 1.000 lượt bán/ngày",
     "runtime_pack": {
         "runtime_id": "e732dda2f41e0a7ff698d5b1",
         "min_runtime_id": "",
@@ -27,7 +27,7 @@
         "_internal/scripts/core/adb_capture.pyd": "a747ce4efceff619c88dbb9865c55653",
         "_internal/scripts/core/api_server.pyd": "84f212f2c8d9fae63446fd2c3a006d0d",
         "_internal/scripts/core/auth_gui.pyd": "5c1495c96a15ba7211564f30aff9cb2c",
-        "_internal/scripts/core/bot_core.pyd": "e44f7733a9a9932f05f3210e127f489d",
+        "_internal/scripts/core/bot_core.pyd": "9376601a9305affa8f1255feca9d6de5",
         "_internal/scripts/core/brand_migrator.pyd": "907483eaed5da5ced8c1aeca83843c7f",
         "_internal/scripts/core/cam_manager.pyd": "aafcab970f86f8e4784d432d384c9dde",
         "_internal/scripts/core/config_manager.pyd": "8548d76f73aa79b66cb4b8a7e07d979c",
@@ -35,7 +35,7 @@
         "_internal/scripts/core/dao_mo_manager.pyd": "e12dc1d9fc2756e32c85b51ac902ebc5",
         "_internal/scripts/core/database_manager.pyd": "6aeee101b7905e03522ef0b388eb69ae",
         "_internal/scripts/core/emulator_backend.pyd": "d4b0667cddd6a18e4f15768991e25489",
-        "_internal/scripts/core/game_ws_bridge.pyd": "6c6758a8934c318823e372bd237535c7",
+        "_internal/scripts/core/game_ws_bridge.pyd": "efe9ebc01236e96cee97789d62f70560",
         "_internal/scripts/core/giao_cu_manager.pyd": "1d09092b576fb8b980cce10876b39d73",
         "_internal/scripts/core/giao_don_cu_manager.pyd": "79dcc96a6cfe9e205174c35d4e209bb4",
         "_internal/scripts/core/gui_core_scripts.pyd": "7c29257e9af8fbdbf27083257e362c86",
@@ -831,7 +831,7 @@
         "_internal/scripts/core/adb_capture.pyd": "5c524f2a0989d7c4dd5d06ae8762b6d662f061e167d59880468b1cfb9cfde819",
         "_internal/scripts/core/api_server.pyd": "ba9995aa0894bcce09e0ddb27886f656cef82c1f84548b32694306f5209caeef",
         "_internal/scripts/core/auth_gui.pyd": "ab6fdefbed40b7f88f5f16ac697724a32d9b473bfe55d269ce0ef40ca44e3395",
-        "_internal/scripts/core/bot_core.pyd": "662830b6c7ef6c8f12f426b4398b9b90d446b00b333ffc9b320b5fb20b4da438",
+        "_internal/scripts/core/bot_core.pyd": "99d179264476a16532b2dbcf4ac6d1b5d228e2455804d0494635be868c8829b1",
         "_internal/scripts/core/brand_migrator.pyd": "bfa140437bf8f1974b127a8582f7da7f4254f969a607b4711be94cd219bdd76d",
         "_internal/scripts/core/cam_manager.pyd": "f2a463547551537073ab3277510d3e1ec4036dfc3be39ddcb9daf722d0e4899d",
         "_internal/scripts/core/config_manager.pyd": "e0a8d074e0f1db0f53cdd40f3fcce38a2ff21c528e831a870d0476f498a0dcae",
@@ -839,7 +839,7 @@
         "_internal/scripts/core/dao_mo_manager.pyd": "98b38c9e5cc59ed05371f3bbac9ef1a89bda0a052f24f5a32d1f044922c2f4ec",
         "_internal/scripts/core/database_manager.pyd": "10ec8605daf9d4c29267d191d283a01ca0b7b2aba7b6be0e113e7c227bb4d4d8",
         "_internal/scripts/core/emulator_backend.pyd": "df6a299f8b10b09f63919069e4214e408815a7280a4c38ed5bc7501660cc4731",
-        "_internal/scripts/core/game_ws_bridge.pyd": "091ac744bbf45983bc3169a2cf05d9910613b3f6ff286b6968f63ca1f788be24",
+        "_internal/scripts/core/game_ws_bridge.pyd": "e8de77dbb42dd5e22fd53a5fac6e5d0b4427b4798063ffafc97399558debb770",
         "_internal/scripts/core/giao_cu_manager.pyd": "ce605ed0759458096874da0da6aa216064a461d26111b6f58da4e33718c24492",
         "_internal/scripts/core/giao_don_cu_manager.pyd": "e2148b01393e4246b2ca466be02a347e2dc88977969eb86fa301199da39ff79d",
         "_internal/scripts/core/gui_core_scripts.pyd": "f3398f7ed23dc5342f626f1e25ae0ea3248080e35789a723c2d42925400a7d74",
@@ -1625,5 +1625,5 @@
         "pic/xuong_nhachinh.png": "c327c2f48ba5545c514f901686969fbacd04b725cde60e43adbedf9789f89a17",
         "pic/yes_ban_tom.png": "007bd95fe6c29155e4f11a3ffa3aa551dd1319b48811ffb1589e96d71f3bed48"
     },
-    "release_sig": "8332793ae3b00eabae9184e1f970de9a670dfc12bbdcf31d51d7c69003ed512fa97bccb0a8cc73c2af1124eb6d9855b1ed96213484b8f909225f37f29ce6620d"
+    "release_sig": "1b8022b05590f54168b2b43b1243f5eb62f259ece801d84a3d4fe0e63a75b95c3f09b90aae7d2c6c5dbda9c51be5ef1ef7cdaf4917d843f49c3b80729283b30c"
 }
