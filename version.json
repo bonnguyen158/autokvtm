@@ -1,6 +1,6 @@
 {
     "version": "1.3.9",
-    "build_time": 1796770998,
+    "build_time": 1796778118,
     "channel": "v2",
     "message": "Nâng cấp xác thực chữ ký số toàn vẹn tệp hệ thống khi khởi chạy và tối ưu đồng bộ cầu nối giả lập tự động.",
     "runtime_pack": {
@@ -35,7 +35,7 @@
         "_internal/scripts/core/dao_mo_manager.pyd": "4d0154c98a4b4e37b1b2ead66ae16ab0",
         "_internal/scripts/core/database_manager.pyd": "935a33bc200809f27cf3bc7d6f0844bf",
         "_internal/scripts/core/emulator_backend.pyd": "8c916131cf54dda1257cb3693b010528",
-        "_internal/scripts/core/game_ws_bridge.pyd": "3662e7fe2d733c9fa81b93df20e2969a",
+        "_internal/scripts/core/game_ws_bridge.pyd": "81f3430ffb44cee5d25b31929223e4cd",
         "_internal/scripts/core/giao_cu_manager.pyd": "d61009649b52ef0ee89d4fa9920ec877",
         "_internal/scripts/core/giao_don_cu_manager.pyd": "f7951e8f61ff0a3fded03c4976f453cd",
         "_internal/scripts/core/gui_core_scripts.pyd": "2a04743f23dfe640c990251c4b2e6232",
@@ -45,7 +45,7 @@
         "_internal/scripts/core/nang_cap_chau_manager.pyd": "afdd5caacdd453323d6827141d7c0733",
         "_internal/scripts/core/nong_hoi_manager.pyd": "4b216c8d7b6c4bed5a08f9ed64f9b8de",
         "_internal/scripts/core/private_scripts_manager.pyd": "34943b6ee568d1b89b18b051aba8a9f5",
-        "_internal/scripts/core/ram_agent_manager.pyd": "92d7fa9b416d02fb3909003dc3677894",
+        "_internal/scripts/core/ram_agent_manager.pyd": "489704a294574def2b1c26db7b86bef8",
         "_internal/scripts/core/release_verifier.pyd": "9e5a11051ebe406082018585d8ccc5f2",
         "_internal/scripts/core/single_instance.pyd": "6afd52f1a8e7f6196efb24de6069b042",
         "_internal/scripts/core/startup_manager.pyd": "aaae495d3e376ea29db66980e17c0394",
@@ -830,7 +830,7 @@
         "_internal/scripts/core/dao_mo_manager.pyd": "4589bd2b9e7647ce7e12372f3eb26bec2c3c978e5d6d62f960fc6ca4971650b2",
         "_internal/scripts/core/database_manager.pyd": "d1b249276c856ff2772a60d83a8d70dff288e95c2873390538fd2bdee824dfa7",
         "_internal/scripts/core/emulator_backend.pyd": "cab8a6d3d4b429d09bbdbd4145b6cd20d3161ecb1d3211c58043469752dac8ee",
-        "_internal/scripts/core/game_ws_bridge.pyd": "436d145826bbdf44e4e8a35ccfc536bed68483ebfc3a0b783ae325eee919f33b",
+        "_internal/scripts/core/game_ws_bridge.pyd": "896c13103a6c30bcd916c2b057420b9632d3afc7c4258cba316265fd67513e20",
         "_internal/scripts/core/giao_cu_manager.pyd": "b10c0e115c3082aab9f8711156007301f3478d458532173d0ff8d6c2647641f0",
         "_internal/scripts/core/giao_don_cu_manager.pyd": "5ba7f95878246e5b6f2cc6478334a57b745bff02a7d0ae015ea6b2077ee54773",
         "_internal/scripts/core/gui_core_scripts.pyd": "af0ef46ada6bdfff183da820a83049b11db56d65fff6f18c2ee8448c09df00ce",
@@ -840,7 +840,7 @@
         "_internal/scripts/core/nang_cap_chau_manager.pyd": "ff36ce4b55be4bdd49e21b764505dfb77fe18564a02fd2b1736ad4bafdda1bbd",
         "_internal/scripts/core/nong_hoi_manager.pyd": "1517efbd988cc5807cab940df7cd7bc93cfd60aaa06b193d74621372db89065d",
         "_internal/scripts/core/private_scripts_manager.pyd": "8b7e1190c337a7296210cdc6e09250771fb73a7a23f1d07648423953a56b4396",
-        "_internal/scripts/core/ram_agent_manager.pyd": "c508c7e7d6eea74d2414bf26c20efc1512be8ab5990d57d84473d49e686135c1",
+        "_internal/scripts/core/ram_agent_manager.pyd": "d97e2f380531b6247fb1d3d1ae6f10d09c17df34813e8d8559cd9bd62395d1ea",
         "_internal/scripts/core/release_verifier.pyd": "9653a2172c4d11a63686f013835197cd903c321c3530bc80a8eb76d114ada676",
         "_internal/scripts/core/single_instance.pyd": "c0bb9f59c671cc1d3a33bbfaf688e24e5a4d34c96a7e86c251c4ebcf42df59cc",
         "_internal/scripts/core/startup_manager.pyd": "4cde94c67ebf6c98d03f0060f650397c1ff8fd4a6da6a3fb80b2a85e7cbc0aa5",
@@ -1607,5 +1607,5 @@
         "pic/xuong_nhachinh.png": "c327c2f48ba5545c514f901686969fbacd04b725cde60e43adbedf9789f89a17",
         "pic/yes_ban_tom.png": "007bd95fe6c29155e4f11a3ffa3aa551dd1319b48811ffb1589e96d71f3bed48"
     },
-    "release_sig": "5b4b7dc51683b9a07db84383334de043b0e93dc30950d1ebc85893f2a04eed860fa21868f954b2e935e89678dd48a4e5cfb5f94c4a5a62a4024ff2684dbaac01"
+    "release_sig": "a3243aeb6bdfe0011872b9c6b40d8afdf0a0e98c85fdb558a9a1f26d1004a6a7e1ca476a3d3a65ddd8d5af5440aa45ad45d20f9d436d1efa38b012100c5ca30d"
 }
