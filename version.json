@@ -1,6 +1,6 @@
 {
     "version": "1.3.13",
-    "build_time": 1796915376,
+    "build_time": 1796985262,
     "channel": "v2",
     "message": "- Ra mắt Tính năng bổ sung: Thông báo nhiệm vụ Nông Hội qua Zalo (lọc nhiệm vụ mục tiêu, chống gửi trùng thông minh, chạy kèm mọi kịch bản)\n- Tối ưu hiệu năng và độ ổn định hệ thống",
     "runtime_pack": {
@@ -90,7 +90,7 @@
         "_internal/scripts/gui/components/__init__.py": "cbd61d0f2dc2ed227541c8119499463e",
         "_internal/scripts/gui/components/config_modal.pyd": "a0b922a5d3c3c79ce35ce4be4f3002e0",
         "_internal/scripts/gui/components/config_modal_delivery.pyd": "e9b5a0ba0964c389d05795f27700d8b3",
-        "_internal/scripts/gui/components/config_modal_dialogs_bg.pyd": "c0d346df0c657ac5868b2e095ae67688",
+        "_internal/scripts/gui/components/config_modal_dialogs_bg.pyd": "34db5870f89bd7662fea270c8241da22",
         "_internal/scripts/gui/components/config_modal_dialogs_extra.pyd": "d9e9ceef7ebb21e5e310eaae60c60a65",
         "_internal/scripts/gui/components/config_modal_dialogs_picker.pyd": "4c2746596efb67c575605cfc35176283",
         "_internal/scripts/gui/components/config_modal_dialogs_shop.pyd": "147f894c280d60fd9bb565ceb11b30a9",
@@ -915,7 +915,7 @@
         "_internal/scripts/gui/components/__init__.py": "65ceefdc983812869a9bb6845cc69e3989fb4e1c171404798bb5a97485faaf2a",
         "_internal/scripts/gui/components/config_modal.pyd": "55c21f6ef81eeb0f8807a61298ef47a746aeae23f8d2fcfc937e3c6b8532fea4",
         "_internal/scripts/gui/components/config_modal_delivery.pyd": "b355fd23b40c23ef53963c71c49d1f83434fcd6c5eb387b0843bde192341610a",
-        "_internal/scripts/gui/components/config_modal_dialogs_bg.pyd": "b1ef9123ec5d2917cb24a0f43e4226ed733cf5bb1f13ca71fc6c2d1ce6fd08e0",
+        "_internal/scripts/gui/components/config_modal_dialogs_bg.pyd": "a935a0ca6195a005ddd43a6ee64e4e4cd3e72c11e3a30db9d4018c5dfa795481",
         "_internal/scripts/gui/components/config_modal_dialogs_extra.pyd": "b058f4b3e5e94d1652821be31f1c15e846cc23e1a27dd6bb196e92a85747cb9f",
         "_internal/scripts/gui/components/config_modal_dialogs_picker.pyd": "b842648c0243d00b3fcbeb4d5819120586bdf4af91ec5e979ad12b61f0909e8c",
         "_internal/scripts/gui/components/config_modal_dialogs_shop.pyd": "b57c675cf681e207aa4b061b34536781d28df5f25e5fa2fcffcec92fca2b5257",
@@ -1667,5 +1667,5 @@
         "pic/xuong_nhachinh.png": "c327c2f48ba5545c514f901686969fbacd04b725cde60e43adbedf9789f89a17",
         "pic/yes_ban_tom.png": "007bd95fe6c29155e4f11a3ffa3aa551dd1319b48811ffb1589e96d71f3bed48"
     },
-    "release_sig": "aadb3c39129ca2bc583e790d9036c81b9689c1a16cdaa674fa5926774948a5af7c21a4438232eebe37216a6cdd68630d8f263a137f2af0e46a8c8b2065afa40a"
+    "release_sig": "693e593e1e32f838e7594d0e2c1015c31f75d06a243810517ea75b0355a1e8dcd016c07e8bc55891ff91164f19f8a89f7e55716a42ecaa9c23a6a1813ff5fd05"
 }
