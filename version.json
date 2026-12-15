@@ -1,6 +1,6 @@
 {
     "version": "1.3.19",
-    "build_time": 1797323559,
+    "build_time": 1797329339,
     "channel": "v2",
     "message": "Thêm kịch bản 4 Trà HH + 8 Nước HH (Mua HHồng)",
     "runtime_pack": {
@@ -54,7 +54,7 @@
         "_internal/scripts/core/lac_da_ba_tu_manager.pyd": "a7bcfb2dc5019a38fc3ee5215ac1b23d",
         "_internal/scripts/core/main_bootstrap.pyd": "cc65c455f983e8bdc73ad11561a3cc5b",
         "_internal/scripts/core/nang_cap_chau_manager.pyd": "92ca787d122b0ffa3f96623b75470dea",
-        "_internal/scripts/core/nong_hoi_manager.pyd": "132ce2f63ae616d55ee383628876b24a",
+        "_internal/scripts/core/nong_hoi_manager.pyd": "fb4608189eeafd82d7146fbcb49e7d2f",
         "_internal/scripts/core/nong_hoi_zalo_notifier.pyd": "653758399170c4597d7a427b77423e80",
         "_internal/scripts/core/private_scripts_manager.pyd": "3194e007cb20d72c37cc66d84e2e5ac4",
         "_internal/scripts/core/ram_agent_manager.pyd": "fc0b535d214697e702f2b452045f2e9a",
@@ -880,7 +880,7 @@
         "_internal/scripts/core/lac_da_ba_tu_manager.pyd": "9ab27455deac2088efbd342e97d5eebf35423a1957a829aba6981cb8634087a6",
         "_internal/scripts/core/main_bootstrap.pyd": "a1cddf6abacdd4b249edd478e9a88212f354986de28eb0bec4b437db8d71f0c3",
         "_internal/scripts/core/nang_cap_chau_manager.pyd": "32e5a00884c53b448a6dc42530edb5b4a9168398f18d8bf6970490ab85f97930",
-        "_internal/scripts/core/nong_hoi_manager.pyd": "775e979a852da57dc098b080736cb903fff523aae2cdb0e8a4d600acb9d69d9f",
+        "_internal/scripts/core/nong_hoi_manager.pyd": "03b7f448df43ea94d99ecd9229bb5c2b32498ca8e4737683bcc702948a88b9b0",
         "_internal/scripts/core/nong_hoi_zalo_notifier.pyd": "d40459abb0169f81ef594a310a4601e494050da55dffe2b62865f24ad1a1811e",
         "_internal/scripts/core/private_scripts_manager.pyd": "ebfd01b472501a46a11820dc2dba1162bd204fbd8f51703269ee1aa236d49ae3",
         "_internal/scripts/core/ram_agent_manager.pyd": "a12e9ff76c56798dd08cb026f3bc61e673f3c66e043936f642e93525c77fa42b",
@@ -1669,5 +1669,5 @@
         "pic/xuong_nhachinh.png": "c327c2f48ba5545c514f901686969fbacd04b725cde60e43adbedf9789f89a17",
         "pic/yes_ban_tom.png": "007bd95fe6c29155e4f11a3ffa3aa551dd1319b48811ffb1589e96d71f3bed48"
     },
-    "release_sig": "b2b8bff16275868ed3a0df574796f1627a46bcbec7690aac30805fffbbeb812d0a8d8933ebab56ee35dc23961851ce081dc7bcb9133cdeb7dc81bb498689c00f"
+    "release_sig": "bc13e3c21273c7d8ef12d888bf248656f99e10486ad794ea1c20fba343dae8df8aec013c31724f1a15b1e365df80472694c1dd075acdfbe19ff23da7314f5b04"
 }
