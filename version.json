@@ -1,8 +1,8 @@
 {
-    "version": "1.3.17",
-    "build_time": 1797308144,
+    "version": "1.3.18",
+    "build_time": 1797308557,
     "channel": "v2",
-    "message": "Tự động cho ăn không lưu cấu hình (tự tắt khi bấm Dừng) và cải thiện độ ổn định tự động xóa nhiệm vụ Nông Hội (tự thử lại khi bảng/máy chủ trễ, không bỏ qua vĩnh viễn)",
+    "message": "Fix lỗi không tự sản xuất khi giao cú",
     "runtime_pack": {
         "runtime_id": "d9e55cb15edd1334ea3f501a",
         "min_runtime_id": "",
@@ -48,7 +48,7 @@
         "_internal/scripts/core/emulator_backend.pyd": "1c2af9006b6cf582c5465470616e0d4b",
         "_internal/scripts/core/game_ws_bridge.pyd": "5e8d1276acea086f16c0e711483dc3a6",
         "_internal/scripts/core/giao_cu_manager.pyd": "8e829e4f8446aabe34306e42f4dac0c7",
-        "_internal/scripts/core/giao_don_cu_manager.pyd": "b2b5a359296accd52a6f8626c0a7e750",
+        "_internal/scripts/core/giao_don_cu_manager.pyd": "b5abff18c93deeb5330523f0175f9273",
         "_internal/scripts/core/gui_core_scripts.pyd": "0eb133d013f862c86ed668219eda69db",
         "_internal/scripts/core/khinh_khi_cau_manager.pyd": "6de8d71ac4d54d8e139ef87808338344",
         "_internal/scripts/core/lac_da_ba_tu_manager.pyd": "a7bcfb2dc5019a38fc3ee5215ac1b23d",
@@ -873,7 +873,7 @@
         "_internal/scripts/core/emulator_backend.pyd": "ba9d9cd1d5bd55d5d56978934862d7f51e2603ce8e30a6f7bd5108491a519882",
         "_internal/scripts/core/game_ws_bridge.pyd": "14f1ae9447858d9c286b16e8d5b69617fbf907a99d9c761456e0c45dd54adea0",
         "_internal/scripts/core/giao_cu_manager.pyd": "0a31546c9189c2eb7bd24a2522ce944bee29039386262399959397319efdc590",
-        "_internal/scripts/core/giao_don_cu_manager.pyd": "93ac9aff690a033e63290714862e2e312074e034f2f18718f4b2c8d1cef77f49",
+        "_internal/scripts/core/giao_don_cu_manager.pyd": "b20d9390c8deae69d514951b02a543b80776118bdf19f0066b31a95d6dd03bd4",
         "_internal/scripts/core/gui_core_scripts.pyd": "c2e5c3447ef1b2ade6ee4f303774b896c78b57db7352fcad999ddf714ec88a85",
         "_internal/scripts/core/khinh_khi_cau_manager.pyd": "83717e4ff58b3a44fbb628f86e14289761e384e8d1cb1e5f003b4cc5573c7841",
         "_internal/scripts/core/lac_da_ba_tu_manager.pyd": "9ab27455deac2088efbd342e97d5eebf35423a1957a829aba6981cb8634087a6",
@@ -1667,5 +1667,5 @@
         "pic/xuong_nhachinh.png": "c327c2f48ba5545c514f901686969fbacd04b725cde60e43adbedf9789f89a17",
         "pic/yes_ban_tom.png": "007bd95fe6c29155e4f11a3ffa3aa551dd1319b48811ffb1589e96d71f3bed48"
     },
-    "release_sig": "c68f7e031350750e6311d37b40a55ca985e74ffd02301236ee42a2c3c4d0c2f1f04872b6c7cabd6d6b4d6ddff9f363f2283f2f735787ff88cff4b5c4942d0a08"
+    "release_sig": "b324eb9ba58c4d7dd2741673932b781779f6f7426b41e2c443e834dc9a97c8c5fd28f373a569c8e9971e7928ce57a0b655b91bb046d032fa3248e1b2e780d903"
 }
