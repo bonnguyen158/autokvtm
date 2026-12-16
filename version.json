@@ -1,6 +1,6 @@
 {
     "version": "1.3.21",
-    "build_time": 1797460454,
+    "build_time": 1797463773,
     "channel": "v2",
     "message": "Fix lỗi đọc sai thông tin chậu trồng cây",
     "runtime_pack": {
@@ -34,7 +34,7 @@
         "_internal/scripts/core/bot_nav.pyd": "fa3e7e7f41b1da416e41978e0c524512",
         "_internal/scripts/core/bot_plant.pyd": "886ae9e4428974d3c590654bc9bdd943",
         "_internal/scripts/core/bot_pot_decor.pyd": "c16094dbc6661c01b24f2d9117bdc1de",
-        "_internal/scripts/core/bot_produce.pyd": "7112323701acda94aeca669b91275b34",
+        "_internal/scripts/core/bot_produce.pyd": "b0cf560ce732cbf2eb1e337464ebae64",
         "_internal/scripts/core/bot_shop.pyd": "ff23b409a6f6508b91af098bb4391407",
         "_internal/scripts/core/bot_state.pyd": "fce3411214ebf4833c2acdd0e4936262",
         "_internal/scripts/core/bot_storage.pyd": "1c231f40686598557d3d929ae5eeadf1",
@@ -71,7 +71,7 @@
         "_internal/scripts/core/ws_nav.pyd": "b4a310614ae044a8c9d7415051b7140d",
         "_internal/scripts/core/ws_plant.pyd": "92a45f387a21f30e2f184eec2d34afda",
         "_internal/scripts/core/ws_pot_decor.pyd": "ad0ae617b77998da9ec48966cd2cc5b1",
-        "_internal/scripts/core/ws_produce.pyd": "986934a7b3056f469824d6bd258b207b",
+        "_internal/scripts/core/ws_produce.pyd": "b101c88b4e3cdf26623dc7cf99764bc9",
         "_internal/scripts/core/ws_shop.pyd": "2cac1d1a951322b2092faea422d94fda",
         "_internal/scripts/core/ws_storage.pyd": "92f204ecb078fbe24149549236f6772b",
         "_internal/scripts/core/ws_transport.pyd": "70563d0905dc8f93a40fcdd3c39764ba",
@@ -863,7 +863,7 @@
         "_internal/scripts/core/bot_nav.pyd": "f6cdd69be8985063504c8957e6f9c77ff009265f2b61fa9235bf0a224a3043f8",
         "_internal/scripts/core/bot_plant.pyd": "6b44e206a1fec1c2e68fe893eb318b2fc555c457a900f8db122028078663429a",
         "_internal/scripts/core/bot_pot_decor.pyd": "5aaa2dab33226c975246fc52f2d37962200bda2a7145942429e411e71ec2c1bf",
-        "_internal/scripts/core/bot_produce.pyd": "a66d7602c3687e35aa5f01a11eb5380d6a5294b1b338365a246950fef1f3d07f",
+        "_internal/scripts/core/bot_produce.pyd": "fc9213eceabc8cfcfcc272e98ca9d95becc1eb8c94c41e438fe56300bf17d44d",
         "_internal/scripts/core/bot_shop.pyd": "9b5df7bb987843fbbc0f0b36f2dc1057c4649f5bb182bc9ead3d6b7c50da7106",
         "_internal/scripts/core/bot_state.pyd": "9714b920b8957415692bb3f1fedb8f7729d8fc9d306c0e3cc02c7a5cbb9584b8",
         "_internal/scripts/core/bot_storage.pyd": "6020a7a85dbee44d8c9f05c572429b297cf2bc7b54300ed386475220f2c3e994",
@@ -900,7 +900,7 @@
         "_internal/scripts/core/ws_nav.pyd": "901656302accabe4f711303a5d72a2dc49757f62efd522999db42b4fa6bea570",
         "_internal/scripts/core/ws_plant.pyd": "1fa8ec7c9af7b304558b0280b2c618f6ab290a0b9ae0660b358882b5f6cd10f9",
         "_internal/scripts/core/ws_pot_decor.pyd": "32c9fd63bd12a159373710f662e5ae90890a3a705cf8a56623b394f4905e777f",
-        "_internal/scripts/core/ws_produce.pyd": "8c606e9a01aceb8f64f87c41de740a0615db7b01922dbe3fe29a68398606eb08",
+        "_internal/scripts/core/ws_produce.pyd": "52cfb4976a4eaddbc1c27a8a36da67b842b54bda4cd3ca996878b628c4c2aea7",
         "_internal/scripts/core/ws_shop.pyd": "a0c7b376a63ffd757637b43002db616d8893e34c732e60752a4277e840ec1075",
         "_internal/scripts/core/ws_storage.pyd": "227a2d6e18d6f85a40ee63dd07e5be3963a37c438b4319adaa4b92f470943828",
         "_internal/scripts/core/ws_transport.pyd": "eec6690b3d272e39420874e3b0514316d44dbe5a86fc03bd9fd9f6887c2256ec",
@@ -1675,5 +1675,5 @@
         "pic/xuong_nhachinh.png": "c327c2f48ba5545c514f901686969fbacd04b725cde60e43adbedf9789f89a17",
         "pic/yes_ban_tom.png": "007bd95fe6c29155e4f11a3ffa3aa551dd1319b48811ffb1589e96d71f3bed48"
     },
-    "release_sig": "e3f0dcd86b9ab134ab398fb3da8a0aed8cff8d2aaca85dd4611a709c9a329c89befd993c51545bb1ea83f35673f93acb98de3e2f5b92ed53e66ada117ec1560e"
+    "release_sig": "67ace0454a59b1f946008f69b2a39a1eb2b37ff4a8acae71c95c411b885f66b837d3b0141841c982d2c6d60da9493b2344b6146cd4a5d429a5af424d8de7a50f"
 }
