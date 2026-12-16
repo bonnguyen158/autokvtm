@@ -1,8 +1,8 @@
 {
-    "version": "1.3.19",
-    "build_time": 1797329339,
+    "version": "1.3.20",
+    "build_time": 1797386741,
     "channel": "v2",
-    "message": "Thêm kịch bản 4 Trà HH + 8 Nước HH (Mua HHồng)",
+    "message": "Fix lỗi tự động chạy nv nông hội đã nhận mặc dù không bật",
     "runtime_pack": {
         "runtime_id": "d9e55cb15edd1334ea3f501a",
         "min_runtime_id": "",
@@ -54,7 +54,7 @@
         "_internal/scripts/core/lac_da_ba_tu_manager.pyd": "a7bcfb2dc5019a38fc3ee5215ac1b23d",
         "_internal/scripts/core/main_bootstrap.pyd": "cc65c455f983e8bdc73ad11561a3cc5b",
         "_internal/scripts/core/nang_cap_chau_manager.pyd": "92ca787d122b0ffa3f96623b75470dea",
-        "_internal/scripts/core/nong_hoi_manager.pyd": "fb4608189eeafd82d7146fbcb49e7d2f",
+        "_internal/scripts/core/nong_hoi_manager.pyd": "b91dafde5672dd24adf293d009647986",
         "_internal/scripts/core/nong_hoi_zalo_notifier.pyd": "653758399170c4597d7a427b77423e80",
         "_internal/scripts/core/private_scripts_manager.pyd": "3194e007cb20d72c37cc66d84e2e5ac4",
         "_internal/scripts/core/ram_agent_manager.pyd": "fc0b535d214697e702f2b452045f2e9a",
@@ -98,7 +98,7 @@
         "_internal/scripts/gui/components/config_modal_guild_panels.pyd": "eeb6c99558838a7096de1230931f201e",
         "_internal/scripts/gui/components/config_modal_shared.pyd": "7da6d65a3a3a6c06b802b8783469552e",
         "_internal/scripts/gui/components/config_modal_trade_panels.pyd": "20fc7e08d0673b58dce82cb159e1e7fb",
-        "_internal/scripts/gui/components/custom_settings_modal.pyd": "f535c233c6fe6af6e1e8ebbcdea5ae7c",
+        "_internal/scripts/gui/components/custom_settings_modal.pyd": "d7e6ce25c88db54019b792212edc34b7",
         "_internal/scripts/gui/components/devtool_modal.pyd": "dd1cbd4ca8736fa05132dbf9ae75c336",
         "_internal/scripts/gui/components/log_viewer.pyd": "2dfa34aacf44ba8095731b21fc10b336",
         "_internal/scripts/gui/components/manage_hidden_modal.pyd": "0afa9d57d9dad5bd04fc84f3e1e5cf14",
@@ -880,7 +880,7 @@
         "_internal/scripts/core/lac_da_ba_tu_manager.pyd": "9ab27455deac2088efbd342e97d5eebf35423a1957a829aba6981cb8634087a6",
         "_internal/scripts/core/main_bootstrap.pyd": "a1cddf6abacdd4b249edd478e9a88212f354986de28eb0bec4b437db8d71f0c3",
         "_internal/scripts/core/nang_cap_chau_manager.pyd": "32e5a00884c53b448a6dc42530edb5b4a9168398f18d8bf6970490ab85f97930",
-        "_internal/scripts/core/nong_hoi_manager.pyd": "03b7f448df43ea94d99ecd9229bb5c2b32498ca8e4737683bcc702948a88b9b0",
+        "_internal/scripts/core/nong_hoi_manager.pyd": "8636c22aab1be4985004f82f1c58bcc498146ff8a4832f9620d3f8b9d86de4d2",
         "_internal/scripts/core/nong_hoi_zalo_notifier.pyd": "d40459abb0169f81ef594a310a4601e494050da55dffe2b62865f24ad1a1811e",
         "_internal/scripts/core/private_scripts_manager.pyd": "ebfd01b472501a46a11820dc2dba1162bd204fbd8f51703269ee1aa236d49ae3",
         "_internal/scripts/core/ram_agent_manager.pyd": "a12e9ff76c56798dd08cb026f3bc61e673f3c66e043936f642e93525c77fa42b",
@@ -924,7 +924,7 @@
         "_internal/scripts/gui/components/config_modal_guild_panels.pyd": "a20b4851e01ad39adafaaba17dd9ae81a1df0ea1ba74f678f627de955e86067e",
         "_internal/scripts/gui/components/config_modal_shared.pyd": "9935c0e9a819012a39cb005f3ad224acb1a0abdfdf34e26798f89c0880ae9ffc",
         "_internal/scripts/gui/components/config_modal_trade_panels.pyd": "018503d21da8bb132d458bf7152f98b3b9530f95e83ab803257b336695f8d2da",
-        "_internal/scripts/gui/components/custom_settings_modal.pyd": "44861b56c899ae2fa2a6586580d6423cb95287fefe3bac2fe1b5715914beaa5a",
+        "_internal/scripts/gui/components/custom_settings_modal.pyd": "b127e50828ad97961ac61e8008aa383ab5ac5876dbf77a6a6e5b0fa3173e2f23",
         "_internal/scripts/gui/components/devtool_modal.pyd": "c7c2af17e20812029754a25350dd4b20936341de3aff554cde1144bf5c2db285",
         "_internal/scripts/gui/components/log_viewer.pyd": "420008e2aa5f26ae7678d0b7dc26341eaf88ac463d32ba5b5d78a4639a33dd46",
         "_internal/scripts/gui/components/manage_hidden_modal.pyd": "1eff298152b987a2ac445565bb03789fabb6cfc36b72c7342e390da562f75b39",
@@ -1669,5 +1669,5 @@
         "pic/xuong_nhachinh.png": "c327c2f48ba5545c514f901686969fbacd04b725cde60e43adbedf9789f89a17",
         "pic/yes_ban_tom.png": "007bd95fe6c29155e4f11a3ffa3aa551dd1319b48811ffb1589e96d71f3bed48"
     },
-    "release_sig": "bc13e3c21273c7d8ef12d888bf248656f99e10486ad794ea1c20fba343dae8df8aec013c31724f1a15b1e365df80472694c1dd075acdfbe19ff23da7314f5b04"
+    "release_sig": "ca8781b8c44d4cbbdb8a00b4457e959f82eb18924cb43d952172454fb29419494066afc69de41df6513a7438ddb203a3d6a58be50a9c93ce19a73d3506e99e0b"
 }
