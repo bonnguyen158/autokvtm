@@ -1,21 +1,21 @@
 {
     "version": "1.4.0",
-    "build_time": 1797825963,
+    "build_time": 1797827861,
     "channel": "v2",
     "message": "Cap nhat KVTM Toolkit v1.4.0",
     "runtime_pack": {
-        "runtime_id": "6260ac58fc2aa240b042fa45",
-        "min_runtime_id": "6260ac58fc2aa240b042fa45",
-        "release_tag": "runtime-6260ac58fc2aa240b042fa45-2c3bdf1f13ef",
+        "runtime_id": "fdbdc3ad27660b51fb4f9cab",
+        "min_runtime_id": "fdbdc3ad27660b51fb4f9cab",
+        "release_tag": "runtime-fdbdc3ad27660b51fb4f9cab-85d59ad7809f",
         "exe_name": "KVTM Toolkit.exe",
         "updater_name": "KVTMTOOLKIT_Updater.exe",
-        "updater_url": "https://github.com/bonnguyen158/autokvtm/releases/download/runtime-6260ac58fc2aa240b042fa45-2c3bdf1f13ef/KVTMTOOLKIT_Updater.exe",
-        "updater_sha256": "3abc26089ba24a7296565d5578d13f0ded8939b2dc00b93ccd3a8df67cc2f937",
-        "updater_size": 14608912,
-        "zip_filename": "KVTM_Runtime_6260ac58fc2aa240b042fa45_2c3bdf1f13ef.zip",
-        "zip_url": "https://github.com/bonnguyen158/autokvtm/releases/download/runtime-6260ac58fc2aa240b042fa45-2c3bdf1f13ef/KVTM_Runtime_6260ac58fc2aa240b042fa45_2c3bdf1f13ef.zip",
-        "zip_sha256": "2c3bdf1f13efb42020beddb2abd3bc98d33cd84aa4c965405b80da1c8eac0dde",
-        "zip_size": 219753216
+        "updater_url": "https://github.com/bonnguyen158/autokvtm/releases/download/runtime-fdbdc3ad27660b51fb4f9cab-85d59ad7809f/KVTMTOOLKIT_Updater.exe",
+        "updater_sha256": "e34c5efec3c0be8bd09e534a92c7b9b06d6f454ecc99f9e8d8ed28a36cb67f8a",
+        "updater_size": 14613129,
+        "zip_filename": "KVTM_Runtime_fdbdc3ad27660b51fb4f9cab_85d59ad7809f.zip",
+        "zip_url": "https://github.com/bonnguyen158/autokvtm/releases/download/runtime-fdbdc3ad27660b51fb4f9cab-85d59ad7809f/KVTM_Runtime_fdbdc3ad27660b51fb4f9cab_85d59ad7809f.zip",
+        "zip_sha256": "85d59ad7809fba7f5bb0d2ed67f7758ff58a2f6895b715168b0a72239cddd517",
+        "zip_size": 219759833
     },
     "files": {
         "_internal/scripts/__init__.py": "cbd61d0f2dc2ed227541c8119499463e",
@@ -1707,5 +1707,5 @@
         "pic/yes_ban_tom.png": "007bd95fe6c29155e4f11a3ffa3aa551dd1319b48811ffb1589e96d71f3bed48",
         "radio.png": "522b8fd4c49d00bf0a1cca5f59df4fea1e59cc8495f1f6d9beeab846c3873e7b"
     },
-    "release_sig": "22d49c193609c9fa1188adbbadf9cb04c3f5936ec52e69be5bd141859a9ecf23cf70d9e857d91c45ebaa701caf3c931c7f8e259c7b6968e311559c62b73e680a"
+    "release_sig": "c6f06286c6794b7fbb1038368ac9d46834cebf4bc522b9397d2016d7f91b445f4a218cb54e83116075aa3d95df67ab4ab323e63e3e8fcd86bab63ad4d987c704"
 }
