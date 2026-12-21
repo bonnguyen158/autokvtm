@@ -1,21 +1,21 @@
 {
     "version": "1.4.0",
-    "build_time": 1797814529,
+    "build_time": 1797820997,
     "channel": "v2",
     "message": "Cap nhat KVTM Toolkit v1.4.0",
     "runtime_pack": {
-        "runtime_id": "ea6ea0d040c71fd61cf10689",
-        "min_runtime_id": "ea6ea0d040c71fd61cf10689",
-        "release_tag": "runtime-ea6ea0d040c71fd61cf10689-3e4b33ffeab3",
+        "runtime_id": "d905d7026d087418ec04d122",
+        "min_runtime_id": "d905d7026d087418ec04d122",
+        "release_tag": "runtime-d905d7026d087418ec04d122-0999749eaa78",
         "exe_name": "KVTM Toolkit.exe",
         "updater_name": "KVTMTOOLKIT_Updater.exe",
-        "updater_url": "https://github.com/bonnguyen158/autokvtm/releases/download/runtime-ea6ea0d040c71fd61cf10689-3e4b33ffeab3/KVTMTOOLKIT_Updater.exe",
-        "updater_sha256": "c7bed8db9233928c7b2c10b4f27a78ca4d10eb4c55fdd023f48d34c7004bf294",
-        "updater_size": 14575345,
-        "zip_filename": "KVTM_Runtime_ea6ea0d040c71fd61cf10689_3e4b33ffeab3.zip",
-        "zip_url": "https://github.com/bonnguyen158/autokvtm/releases/download/runtime-ea6ea0d040c71fd61cf10689-3e4b33ffeab3/KVTM_Runtime_ea6ea0d040c71fd61cf10689_3e4b33ffeab3.zip",
-        "zip_sha256": "3e4b33ffeab3878d3884b46eb06de11287ebbc0662b737c85a3210bbe0b2fefe",
-        "zip_size": 219720124
+        "updater_url": "https://github.com/bonnguyen158/autokvtm/releases/download/runtime-d905d7026d087418ec04d122-0999749eaa78/KVTMTOOLKIT_Updater.exe",
+        "updater_sha256": "4e9397ce0ea71dd5ee7580e5bf7628ff1048417d1adacfeaf3012423bc0e3524",
+        "updater_size": 14606844,
+        "zip_filename": "KVTM_Runtime_d905d7026d087418ec04d122_0999749eaa78.zip",
+        "zip_url": "https://github.com/bonnguyen158/autokvtm/releases/download/runtime-d905d7026d087418ec04d122-0999749eaa78/KVTM_Runtime_d905d7026d087418ec04d122_0999749eaa78.zip",
+        "zip_sha256": "0999749eaa789eff0a3f6864ea2e27fb06051bef6c25e1b50b85185f8bc9bcae",
+        "zip_size": 219751652
     },
     "files": {
         "_internal/scripts/__init__.py": "cbd61d0f2dc2ed227541c8119499463e",
@@ -66,7 +66,7 @@
         "_internal/scripts/core/sys_utils.pyd": "6947fb0555872b707693e309a0f72429",
         "_internal/scripts/core/thue_tom_manager.pyd": "1810d7dfa59aab8d238cf8a200e8dcc7",
         "_internal/scripts/core/trong_cay_tu_van.pyd": "dda62d34c98fef299c4289be7fe0b468",
-        "_internal/scripts/core/update_manager.pyd": "973454f40cb95afa213c84a06cc131ac",
+        "_internal/scripts/core/update_manager.pyd": "4a6965b6b212283217768a6a47abedbb",
         "_internal/scripts/core/vong_quay_he_manager.pyd": "71dd794090e86e5c28976cf82c6d2019",
         "_internal/scripts/core/ws_catalog.pyd": "f12c44f30a52a61b6b0e4f2365c3d83e",
         "_internal/scripts/core/ws_js_compact.pyd": "1681093ec89c39857c0e169300b3a0b7",
@@ -911,7 +911,7 @@
         "_internal/scripts/core/sys_utils.pyd": "b3435a6f8679b275c77528aaca09522b61ad75356bae13f0362f8261b5b417aa",
         "_internal/scripts/core/thue_tom_manager.pyd": "c96da29663ba38c765326b065b5e493ca40daa3dd5fe84daab59146a12004de8",
         "_internal/scripts/core/trong_cay_tu_van.pyd": "0296c05f87a3006551851d3259c2090f612640c5f8137119dd6c0d64d3e0c7d7",
-        "_internal/scripts/core/update_manager.pyd": "995fa837ffe9e59d292a9c5484c4eda3753f35e8a2e167d3f034f86c226e4fb4",
+        "_internal/scripts/core/update_manager.pyd": "0e54fd808ccbfc5a51814c258dc83aaed9faad4095835e2003b07233d77ad638",
         "_internal/scripts/core/vong_quay_he_manager.pyd": "cb3192371435019394e3da2f7571a1ac036ca01f32d0cc41d2badf7685e858a0",
         "_internal/scripts/core/ws_catalog.pyd": "1d7d6cf08d02b7c0c8c5587e53d6cdf7ef8a14364c437772bf2799e9a8c6ad7e",
         "_internal/scripts/core/ws_js_compact.pyd": "cfe86b0e87b2e1ec1e4fcea7bb938504bd805593fdd98fd0159ae010e2a4ef77",
@@ -1707,5 +1707,5 @@
         "pic/yes_ban_tom.png": "007bd95fe6c29155e4f11a3ffa3aa551dd1319b48811ffb1589e96d71f3bed48",
         "radio.png": "522b8fd4c49d00bf0a1cca5f59df4fea1e59cc8495f1f6d9beeab846c3873e7b"
     },
-    "release_sig": "7fa61d432a9c2f3cabcc48979e684196597ba6c8c7d4a3e2a3946852a7d8f8fc27e53800109106e062748f0eb86b5978b841fc5aac91c005f33b75348420aa0d"
+    "release_sig": "1d7a0cd1db7f4b7977fe5c1cb10ba3f46bc0cb0b75af519dee9356e0ff71d5041f187996fe7d80ce4bb5b09c3d95492e96b9da031021fa9b809738a051be8e0d"
 }
