@@ -1,21 +1,21 @@
 {
     "version": "1.4.0",
-    "build_time": 1797820997,
+    "build_time": 1797825963,
     "channel": "v2",
     "message": "Cap nhat KVTM Toolkit v1.4.0",
     "runtime_pack": {
-        "runtime_id": "d905d7026d087418ec04d122",
-        "min_runtime_id": "d905d7026d087418ec04d122",
-        "release_tag": "runtime-d905d7026d087418ec04d122-0999749eaa78",
+        "runtime_id": "6260ac58fc2aa240b042fa45",
+        "min_runtime_id": "6260ac58fc2aa240b042fa45",
+        "release_tag": "runtime-6260ac58fc2aa240b042fa45-2c3bdf1f13ef",
         "exe_name": "KVTM Toolkit.exe",
         "updater_name": "KVTMTOOLKIT_Updater.exe",
-        "updater_url": "https://github.com/bonnguyen158/autokvtm/releases/download/runtime-d905d7026d087418ec04d122-0999749eaa78/KVTMTOOLKIT_Updater.exe",
-        "updater_sha256": "4e9397ce0ea71dd5ee7580e5bf7628ff1048417d1adacfeaf3012423bc0e3524",
-        "updater_size": 14606844,
-        "zip_filename": "KVTM_Runtime_d905d7026d087418ec04d122_0999749eaa78.zip",
-        "zip_url": "https://github.com/bonnguyen158/autokvtm/releases/download/runtime-d905d7026d087418ec04d122-0999749eaa78/KVTM_Runtime_d905d7026d087418ec04d122_0999749eaa78.zip",
-        "zip_sha256": "0999749eaa789eff0a3f6864ea2e27fb06051bef6c25e1b50b85185f8bc9bcae",
-        "zip_size": 219751652
+        "updater_url": "https://github.com/bonnguyen158/autokvtm/releases/download/runtime-6260ac58fc2aa240b042fa45-2c3bdf1f13ef/KVTMTOOLKIT_Updater.exe",
+        "updater_sha256": "3abc26089ba24a7296565d5578d13f0ded8939b2dc00b93ccd3a8df67cc2f937",
+        "updater_size": 14608912,
+        "zip_filename": "KVTM_Runtime_6260ac58fc2aa240b042fa45_2c3bdf1f13ef.zip",
+        "zip_url": "https://github.com/bonnguyen158/autokvtm/releases/download/runtime-6260ac58fc2aa240b042fa45-2c3bdf1f13ef/KVTM_Runtime_6260ac58fc2aa240b042fa45_2c3bdf1f13ef.zip",
+        "zip_sha256": "2c3bdf1f13efb42020beddb2abd3bc98d33cd84aa4c965405b80da1c8eac0dde",
+        "zip_size": 219753216
     },
     "files": {
         "_internal/scripts/__init__.py": "cbd61d0f2dc2ed227541c8119499463e",
@@ -42,10 +42,10 @@
         "_internal/scripts/core/brand_migrator.pyd": "4cc8778b1d79507c1e61ea9eba6cf058",
         "_internal/scripts/core/cam_manager.pyd": "6c564d8a58a5d5122be3c0c676e5b1b7",
         "_internal/scripts/core/config_manager.pyd": "96e2bc7d87143131df5f205df00452ca",
-        "_internal/scripts/core/crash_recovery.pyd": "9bf87d8393cd5e92bb3dded973dc35a6",
+        "_internal/scripts/core/crash_recovery.pyd": "0e221da9cd06f85d5c4a79d5536a50be",
         "_internal/scripts/core/dao_mo_manager.pyd": "5b935d6c1a44534d4d19f5cab211cffa",
         "_internal/scripts/core/database_manager.pyd": "cc8138ebc5bdf3fb523e14fb9c7740c3",
-        "_internal/scripts/core/edition_config.pyd": "bc84b8b271f0effbd53a2da3e315c0fb",
+        "_internal/scripts/core/edition_config.pyd": "e5cfb7faf8b76ea76cecdbfa05db5040",
         "_internal/scripts/core/emulator_backend.pyd": "2778d4b56f1f741ea36981d3a5a3d5ab",
         "_internal/scripts/core/game_ws_bridge.pyd": "9d3bf018e2aa6df0775bf4c52ebf3256",
         "_internal/scripts/core/giao_cu_manager.pyd": "6ca772b4debdc327e06b87c6d2d056e3",
@@ -887,10 +887,10 @@
         "_internal/scripts/core/brand_migrator.pyd": "592ed18d4c208a756375796d2bc8359700a3100b38ce286eedb0a4e33fce5e07",
         "_internal/scripts/core/cam_manager.pyd": "80708688ae6a289bb8b15da22301c3a4fbae6aa384add95eeb62145583b2755a",
         "_internal/scripts/core/config_manager.pyd": "286c39498ea4b864be0dc963fc27022d37e0cb55af89c28bdcb7bda4d6878fff",
-        "_internal/scripts/core/crash_recovery.pyd": "62b4e2170330b926f778d138ddc416c81c8b13e48769340d5c999824d43718b1",
+        "_internal/scripts/core/crash_recovery.pyd": "f89d15093057f81663b7d0f2e9f48c4f8450d66be6934a724004a212849aa787",
         "_internal/scripts/core/dao_mo_manager.pyd": "8a0f165c0d9e52a521dca2e9835ec0819bc09b796393ef4b2fc8145358e23cff",
         "_internal/scripts/core/database_manager.pyd": "8e99a390742dd4c1feccd35a792a5e30ea214cd9932d0429d8d9063d159e0c7b",
-        "_internal/scripts/core/edition_config.pyd": "ea2117724182c3f55483218db87b1749635823588653a27e48fa1d3e8d54f9f2",
+        "_internal/scripts/core/edition_config.pyd": "d88c5045aea483628b3697975799452cfa7c99ff881f1b9719d34dde92b4c33e",
         "_internal/scripts/core/emulator_backend.pyd": "4ef9a20130d60809e1d47fe3491a03e35efaa92306311e0f647fd75346e35e00",
         "_internal/scripts/core/game_ws_bridge.pyd": "af424dd7ab52feeaa71ca528484ad30c6f8698473de4c9ad44231b6f305b94cb",
         "_internal/scripts/core/giao_cu_manager.pyd": "516918bdd8f69f4dd844be5f96ca1bd2778ce933532fec5c0d9af90666ed36e2",
@@ -1707,5 +1707,5 @@
         "pic/yes_ban_tom.png": "007bd95fe6c29155e4f11a3ffa3aa551dd1319b48811ffb1589e96d71f3bed48",
         "radio.png": "522b8fd4c49d00bf0a1cca5f59df4fea1e59cc8495f1f6d9beeab846c3873e7b"
     },
-    "release_sig": "1d7a0cd1db7f4b7977fe5c1cb10ba3f46bc0cb0b75af519dee9356e0ff71d5041f187996fe7d80ce4bb5b09c3d95492e96b9da031021fa9b809738a051be8e0d"
+    "release_sig": "22d49c193609c9fa1188adbbadf9cb04c3f5936ec52e69be5bd141859a9ecf23cf70d9e857d91c45ebaa701caf3c931c7f8e259c7b6968e311559c62b73e680a"
 }
