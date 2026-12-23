@@ -1,8 +1,8 @@
 {
     "version": "1.4.1",
-    "build_time": 1798029224,
+    "build_time": 1798031496,
     "channel": "v2",
-    "message": "Cập nhật v1.4.1:\\n- Kịch bản Săn hộp quà Noel (Sự kiện 2027): đi một mạch hết danh sách bạn và tự dừng khi đủ trần ngày.\\n- Tương tác Zalo Nông Hội: tối ưu Keep-Alive 25s chống rớt tin & chống dừng oan listener, tự bỏ qua tin tag kèm người khác.\\n- Xả tồn kho (Tự động & Độc lập): thêm 3 chế độ chờ (Giữ game tại nhà chính chạy tác vụ nền/Zalo, Tắt game giữ giả lập, Tắt hẳn LDPlayer).\\n- Giao diện: sửa lỗi popup Xem Log hiển thị lệch acc đang chọn và nâng độ tương phản khung lưu ý trang Cập nhật.",
+    "message": "Cập nhật v1.4.1:\\n- Kịch bản Săn hộp quà Noel (Sự kiện 2027): đi một mạch hết danh sách bạn và tự dừng khi đủ trần ngày.\\n- Tương tác Zalo Nông Hội: tối ưu Keep-Alive 25s chống rớt tin & chống dừng oan listener, tự bỏ qua tin tag kèm người khác, cho phép xóa tự do theo mã trên bảng (bảo vệ Đúc Chậu chưa thông báo).\\n- Xả tồn kho (Tự động & Độc lập): thêm 3 chế độ chờ (Giữ game tại nhà chính chạy tác vụ nền/Zalo, Tắt game giữ giả lập, Tắt hẳn LDPlayer).\\n- Giao diện: sửa lỗi popup Xem Log hiển thị lệch acc đang chọn và nâng độ tương phản khung lưu ý trang Cập nhật.",
     "runtime_pack": {
         "runtime_id": "bd158e68c0a81db9fa85e9dc",
         "min_runtime_id": "bd158e68c0a81db9fa85e9dc",
@@ -57,8 +57,8 @@
         "_internal/scripts/core/main_bootstrap.pyd": "6ca4627ef97af1f8d042c9d57b5212ce",
         "_internal/scripts/core/mua_vat_pham_lien_kho_manager.pyd": "d7271349bd13ffc784f1ca054e4235e4",
         "_internal/scripts/core/nang_cap_chau_manager.pyd": "ad335d67ae403e28f7e0b85a6dd7ffb5",
-        "_internal/scripts/core/nong_hoi_manager.pyd": "1f056ce8cd3f1f4226eecc1bd84ebb90",
-        "_internal/scripts/core/nong_hoi_zalo_interactive.pyd": "d26fec397fde8828c02fc8671274e2c7",
+        "_internal/scripts/core/nong_hoi_manager.pyd": "052760e2b9b744fe3317ed0f99e3c06b",
+        "_internal/scripts/core/nong_hoi_zalo_interactive.pyd": "11ae68546c41941f7bea210f24a8a620",
         "_internal/scripts/core/nong_hoi_zalo_notifier.pyd": "823fb011d0e163635f125c4f84ae53e9",
         "_internal/scripts/core/private_scripts_manager.pyd": "160dce872cb43a78169d43e69a4d807a",
         "_internal/scripts/core/ram_agent_manager.pyd": "5f26f4aea67d5fad09fe227eb0b880f4",
@@ -905,8 +905,8 @@
         "_internal/scripts/core/main_bootstrap.pyd": "b5d337ec7cf19307eadc4f66a3e6ab597c0be2e1d147f22939b839f7db12e0f5",
         "_internal/scripts/core/mua_vat_pham_lien_kho_manager.pyd": "c8c8e77a28ca385b110fc99c2ef8cd276c3d6ce4b38126e18b6cd9c12388f02f",
         "_internal/scripts/core/nang_cap_chau_manager.pyd": "6756c28f4de184a99cdb331a0ba6db4edb27b391c7765d3c75d402e0c5363f57",
-        "_internal/scripts/core/nong_hoi_manager.pyd": "b841ae8ec0cf478b255dc7191f5d1d162dadc6fdda93e9ea40c1d6b254e3553d",
-        "_internal/scripts/core/nong_hoi_zalo_interactive.pyd": "b268f3de80a9301020f1c7204e99bf8a840080d703e11c4c5b99a3736bc4b9f0",
+        "_internal/scripts/core/nong_hoi_manager.pyd": "418d07ea24afb3b78343acbe1f0eec00d5616799351729900a56a23f9429a462",
+        "_internal/scripts/core/nong_hoi_zalo_interactive.pyd": "6c3df59479fa22a634a3b3f1691a67ba5a947bdbf7bd473d7e3d849bfb3b86dd",
         "_internal/scripts/core/nong_hoi_zalo_notifier.pyd": "468944737d5f197218c4f503f08d32f0900a102278118d9612193d2eeca084c8",
         "_internal/scripts/core/private_scripts_manager.pyd": "4c458a116c11b194b58b634448b3d912d5bd79b95283562cf29b7cdb94715657",
         "_internal/scripts/core/ram_agent_manager.pyd": "3010240f6ef3d774228460d4a36c26048cf9c5f341a153b30602d07e046d4c1d",
@@ -1713,5 +1713,5 @@
         "pic/yes_ban_tom.png": "007bd95fe6c29155e4f11a3ffa3aa551dd1319b48811ffb1589e96d71f3bed48",
         "radio.png": "522b8fd4c49d00bf0a1cca5f59df4fea1e59cc8495f1f6d9beeab846c3873e7b"
     },
-    "release_sig": "6ff605255c66047ffd77cd3a6af17817e78f5023bdc701e0580cac08af8722348d0f1009f952ccb0ca6c0accc8cda9b9683f88a2da1fee893846c4837997fd0a"
+    "release_sig": "92e8929c05544d196db29e945ddfe54fdda674bf7837b385c55cdda5cbc651913274b92789cc0730e2b74c65a6d3deb0dd5fbc281faa764e5da081334e7d9e0f"
 }
