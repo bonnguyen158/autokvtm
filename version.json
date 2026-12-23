@@ -1,6 +1,6 @@
 {
     "version": "1.4.1",
-    "build_time": 1798009884,
+    "build_time": 1798011274,
     "channel": "v2",
     "message": "Thêm kịch bản Săn hộp quà Noel",
     "runtime_pack": {
@@ -47,7 +47,7 @@
         "_internal/scripts/core/database_manager.pyd": "04baa62271450414e1b79ebea8ea8785",
         "_internal/scripts/core/edition_config.pyd": "6dd29dd1a8bdca28731f419e0cc10ffc",
         "_internal/scripts/core/emulator_backend.pyd": "2778d4b56f1f741ea36981d3a5a3d5ab",
-        "_internal/scripts/core/event2027_manager.pyd": "3f792afb24781083fc39a31f7ccff98f",
+        "_internal/scripts/core/event2027_manager.pyd": "ecb89629ca5c935de08d20bc1c1c8b57",
         "_internal/scripts/core/game_ws_bridge.pyd": "9d3bf018e2aa6df0775bf4c52ebf3256",
         "_internal/scripts/core/giao_cu_manager.pyd": "6ca772b4debdc327e06b87c6d2d056e3",
         "_internal/scripts/core/giao_don_cu_manager.pyd": "4438925e21c63f6154a1d80cf16fb712",
@@ -99,7 +99,7 @@
         "_internal/scripts/gui/components/config_modal_dialogs_picker.pyd": "3f6a767f5a6103769ffecfd5888a3167",
         "_internal/scripts/gui/components/config_modal_dialogs_shop.pyd": "f7a14271925a0b5290af8cb566938285",
         "_internal/scripts/gui/components/config_modal_farm_panels.pyd": "7d97bf1a2c191a84c48a550128b7f45c",
-        "_internal/scripts/gui/components/config_modal_guild_panels.pyd": "08745d3d0337f3b25e1d7139ec253cb4",
+        "_internal/scripts/gui/components/config_modal_guild_panels.pyd": "39a514a6f0ffe77ddd18ea998398b9d1",
         "_internal/scripts/gui/components/config_modal_shared.pyd": "2bd777c67341a7ccdb58a57a9b384519",
         "_internal/scripts/gui/components/config_modal_trade_panels.pyd": "af0489eab2a07c817d2118c2ed155e85",
         "_internal/scripts/gui/components/custom_settings_modal.pyd": "f27aadba07476081ce48fc329ca30d89",
@@ -169,7 +169,7 @@
         "_internal/scripts/nuoctao6_duasay7.pyd": "3b94fa299343e26f66cb8ebeed04bd75",
         "_internal/scripts/oai_say_8.pyd": "34cf845876042bc2ca60e8d1e6dbf9ce",
         "_internal/scripts/oaisay8_ntuyet9.pyd": "122e24ac3ac6a340307ac7bc35f008bc",
-        "_internal/scripts/san_hop_qua_noel.pyd": "7b987750814ff196b7447e6dac0a9ce6",
+        "_internal/scripts/san_hop_qua_noel.pyd": "5a53f7ec386ed5e688e45d1a2428aed3",
         "_internal/scripts/san_xuat_ngoc.pyd": "e0412a097ba2d3790fe65abafb1bcd73",
         "_internal/scripts/tao_say_2.pyd": "00e3585f75ed4812a274d3db937dd596",
         "_internal/scripts/tra_hh4_nhh8.pyd": "abeceaee82416f8255c484974d354918",
@@ -895,7 +895,7 @@
         "_internal/scripts/core/database_manager.pyd": "345f713c500a0bd94d860a754366244ab774ff1bc743fe0b37291bb03301d712",
         "_internal/scripts/core/edition_config.pyd": "9fad93ea02587bf5dac3368b0b71b5a59c1b660745cce53baf26b4c4095d9764",
         "_internal/scripts/core/emulator_backend.pyd": "4ef9a20130d60809e1d47fe3491a03e35efaa92306311e0f647fd75346e35e00",
-        "_internal/scripts/core/event2027_manager.pyd": "cf1747528aed10e20e477096d33f34232c4601d68cd4b29d5fde1fdf7f23ce39",
+        "_internal/scripts/core/event2027_manager.pyd": "cd66a53863ac8f05af4ca0c994cd3bf83da70ed9e3bc0043df95b95e326dafdd",
         "_internal/scripts/core/game_ws_bridge.pyd": "af424dd7ab52feeaa71ca528484ad30c6f8698473de4c9ad44231b6f305b94cb",
         "_internal/scripts/core/giao_cu_manager.pyd": "516918bdd8f69f4dd844be5f96ca1bd2778ce933532fec5c0d9af90666ed36e2",
         "_internal/scripts/core/giao_don_cu_manager.pyd": "6dd126ab0394606787874c47b3a4ac35d8642c1216592b481ad90a3e2ea0e174",
@@ -947,7 +947,7 @@
         "_internal/scripts/gui/components/config_modal_dialogs_picker.pyd": "fa46f5fae3d16eb9c5acea90467d5718def2b8f51e4d4ebbac57bc0ea7212e3a",
         "_internal/scripts/gui/components/config_modal_dialogs_shop.pyd": "8302248af2aacac3ce31e2427a6ebe726189a185934363b9b6d37cb5b564108b",
         "_internal/scripts/gui/components/config_modal_farm_panels.pyd": "6a7d6105008643e105fb4ca2d61b02fb65298cf6bf684cc5b088c5c320f527f6",
-        "_internal/scripts/gui/components/config_modal_guild_panels.pyd": "5c9ab557a14f79e110b48c0b74c355f5e5bb164bdca9c45f372231364e64c1ac",
+        "_internal/scripts/gui/components/config_modal_guild_panels.pyd": "7f0dbdb0543d60c6f25ab67de6fda09f38ab820a164568229e2ac138b39dc75d",
         "_internal/scripts/gui/components/config_modal_shared.pyd": "b308725478eb5d38b7561d14b56aaf6d8350040777311c1919f9f66697161833",
         "_internal/scripts/gui/components/config_modal_trade_panels.pyd": "409c669d3906257009e1d7977893201bd056863dd7115c0eef1cbfaaa9a74eec",
         "_internal/scripts/gui/components/custom_settings_modal.pyd": "d7f074ff8291aa30c5faf7d4d9698a0308182bdbb7e074a87f794578511043f6",
@@ -1017,7 +1017,7 @@
         "_internal/scripts/nuoctao6_duasay7.pyd": "5a743f723e60f5b4abd670cfec4adbc355373925ac97a69e0df3be50f21b6171",
         "_internal/scripts/oai_say_8.pyd": "5796d77e45d7685a946c02426bec702ab53173e38c5834bf23019c32e37138ee",
         "_internal/scripts/oaisay8_ntuyet9.pyd": "e508c81b54cf0a7ff61bd0a20fb88d62a5982fbca38afa9a0c132f8a047c6a1e",
-        "_internal/scripts/san_hop_qua_noel.pyd": "ce8f0c2fe2e1a7c2aedfb97b58192bbe34c54ba085b74bcc22360e6ed3d36b2b",
+        "_internal/scripts/san_hop_qua_noel.pyd": "76e3e199853d6dbe7a629fddb21d8a221fc99302b20e7c1b4e5718cc2796610a",
         "_internal/scripts/san_xuat_ngoc.pyd": "6b6f32ae30c99ea22363f6152ae0f8076c22b33f18c02f390c8a7adcc6cc7bfa",
         "_internal/scripts/tao_say_2.pyd": "bd67fb65f4d2134de502e8a3f2b72097eec874b3089f6b6e976837c4a35aad00",
         "_internal/scripts/tra_hh4_nhh8.pyd": "6584fb85abd65cf4eb5e85467ce9ae7844578df796c5854571addad61614da05",
@@ -1713,5 +1713,5 @@
         "pic/yes_ban_tom.png": "007bd95fe6c29155e4f11a3ffa3aa551dd1319b48811ffb1589e96d71f3bed48",
         "radio.png": "522b8fd4c49d00bf0a1cca5f59df4fea1e59cc8495f1f6d9beeab846c3873e7b"
     },
-    "release_sig": "b738af862266eab931ccee24d0d83e0f0d4dcb0d0b0af3040e44b0aff3aa01dd575a00029451d1a5ade8b25f06e07a4e59112e84c6d85f15157e16211fae2804"
+    "release_sig": "b58c273e68a80125ed3287312ec8093aecc7354905ad4f31554d469149bd481b8df364dc278b8622be6afcd6b500a81b7991edcbe40b55dffd29e325e191b206"
 }
