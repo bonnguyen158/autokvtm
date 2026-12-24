@@ -1,6 +1,6 @@
 {
     "version": "1.4.3",
-    "build_time": 1798091279,
+    "build_time": 1798093100,
     "channel": "v2",
     "message": "Thêm các kịch bản:\n- 9 Dừa Sấy\n- 9 Hấu Sấy\n- 9 Nước Dừa (Tầng 1-3)\n- 9 Trà Sấy (Tầng 1-5)\n- 9 Sinh Tố Mít (Tầng 3-5)\n- 9 Mít Sấy (Tầng 2-5)\n- 6 Oải Hương Sấy + 6 Nước Chanh",
     "runtime_pack": {
@@ -111,7 +111,7 @@
         "_internal/scripts/gui/components/recharge_dialog.pyd": "df163b52ab58a623e5b9d785b2e5510a",
         "_internal/scripts/gui/components/renew_dialog.pyd": "fe4b1f5bc8eb161b46532b31bc67cca8",
         "_internal/scripts/gui/components/script_detail_dialog.pyd": "dc62e0a3097e53c5c4b5febc9fb84989",
-        "_internal/scripts/gui/components/sidebar.pyd": "1b2e07522869a74b4a21932426e1d8d2",
+        "_internal/scripts/gui/components/sidebar.pyd": "e70a91aa09b6ed6ab797db756f21bc20",
         "_internal/scripts/gui/components/title_bar.pyd": "8342527edde50acecbce1b4ba301add3",
         "_internal/scripts/gui/main_window.pyd": "f920cdde699fff6afc4d16559ea55ea5",
         "_internal/scripts/gui/pages/__init__.py": "cbd61d0f2dc2ed227541c8119499463e",
@@ -966,7 +966,7 @@
         "_internal/scripts/gui/components/recharge_dialog.pyd": "af075f0583fcc9a8c87951ad5d9f6ea2850efc855bf410dbf06f0d147f1f0bde",
         "_internal/scripts/gui/components/renew_dialog.pyd": "d59d9cd05f120841f357e42933357a94bb49dc076ac464dc88ec21ce376e7e0b",
         "_internal/scripts/gui/components/script_detail_dialog.pyd": "90f6b9533b912053c9f7ef55b619d24f8a8dd70d1b021ec0996ea035a24a9fb1",
-        "_internal/scripts/gui/components/sidebar.pyd": "ca614154e34869488e14afef272ef94b2095c74383d16f24279fb6411d4aaa0e",
+        "_internal/scripts/gui/components/sidebar.pyd": "b932bdce0d5724945cf52607890b5d85a525537cb994b55c2df5c7c9c417c0bb",
         "_internal/scripts/gui/components/title_bar.pyd": "8fa03ed5c3af65786de19bb913dcdb59d3a6bcb6019ba1708cb331541d4c84de",
         "_internal/scripts/gui/main_window.pyd": "8ae5fd57f44ac7b9c54f1a68b0b30a6b291b7e104e8be5ebc3b7080cecdc7f9f",
         "_internal/scripts/gui/pages/__init__.py": "65ceefdc983812869a9bb6845cc69e3989fb4e1c171404798bb5a97485faaf2a",
@@ -1727,5 +1727,5 @@
         "pic/yes_ban_tom.png": "007bd95fe6c29155e4f11a3ffa3aa551dd1319b48811ffb1589e96d71f3bed48",
         "radio.png": "522b8fd4c49d00bf0a1cca5f59df4fea1e59cc8495f1f6d9beeab846c3873e7b"
     },
-    "release_sig": "a472046946b248ee095b36a6beb44a740a24adbee9c7a6d595a39adbc696d190314cb3801d50c6a5ee7828d0cb62fa0388a5a05ceac0d991f61f5a843771de0d"
+    "release_sig": "d4c2c905f738e0ae05ffedd37b12623cb5bff0308512e373b1d15d641833bdbf6408c4ca506d27eb4cf95c4e04490682901a523931f9f89ee7a118e967484903"
 }
