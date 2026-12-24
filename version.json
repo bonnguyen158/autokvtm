@@ -1,8 +1,8 @@
 {
-    "version": "1.4.3",
-    "build_time": 1798093100,
+    "version": "1.4.4",
+    "build_time": 1798106457,
     "channel": "v2",
-    "message": "Thêm các kịch bản:\n- 9 Dừa Sấy\n- 9 Hấu Sấy\n- 9 Nước Dừa (Tầng 1-3)\n- 9 Trà Sấy (Tầng 1-5)\n- 9 Sinh Tố Mít (Tầng 3-5)\n- 9 Mít Sấy (Tầng 2-5)\n- 6 Oải Hương Sấy + 6 Nước Chanh",
+    "message": "Nâng cấp Bot tương tác Zalo Nông Hội:\n- Hỗ trợ FOSTA AI trả lời tự nhiên theo bảng nhiệm vụ (tự dự phòng cục bộ khi hết quota)\n- Hỗ trợ lọc nhiệm vụ theo trạng thái chờ hồi / đang hồi / sẵn sàng",
     "runtime_pack": {
         "runtime_id": "bd158e68c0a81db9fa85e9dc",
         "min_runtime_id": "bd158e68c0a81db9fa85e9dc",
@@ -57,8 +57,8 @@
         "_internal/scripts/core/main_bootstrap.pyd": "6ca4627ef97af1f8d042c9d57b5212ce",
         "_internal/scripts/core/mua_vat_pham_lien_kho_manager.pyd": "2fcb7d96a015cd3fb3a0dfcc2835e4d5",
         "_internal/scripts/core/nang_cap_chau_manager.pyd": "ad335d67ae403e28f7e0b85a6dd7ffb5",
-        "_internal/scripts/core/nong_hoi_manager.pyd": "37f90ce80bc582d31ae6fcc3ef0146b3",
-        "_internal/scripts/core/nong_hoi_zalo_interactive.pyd": "11ae68546c41941f7bea210f24a8a620",
+        "_internal/scripts/core/nong_hoi_manager.pyd": "523255131dbbd72fbba982a23db5b1d3",
+        "_internal/scripts/core/nong_hoi_zalo_interactive.pyd": "9a2d546244c8dacd128688e3385a6f55",
         "_internal/scripts/core/nong_hoi_zalo_notifier.pyd": "14b42e72acb7861fbebab3d4eb7b1f40",
         "_internal/scripts/core/private_scripts_manager.pyd": "160dce872cb43a78169d43e69a4d807a",
         "_internal/scripts/core/ram_agent_manager.pyd": "5f26f4aea67d5fad09fe227eb0b880f4",
@@ -912,8 +912,8 @@
         "_internal/scripts/core/main_bootstrap.pyd": "b5d337ec7cf19307eadc4f66a3e6ab597c0be2e1d147f22939b839f7db12e0f5",
         "_internal/scripts/core/mua_vat_pham_lien_kho_manager.pyd": "27a56d21f6ddaa9cd326e55dbfffcca7e5e547c1f15fd448f87a0d4b3159fdeb",
         "_internal/scripts/core/nang_cap_chau_manager.pyd": "6756c28f4de184a99cdb331a0ba6db4edb27b391c7765d3c75d402e0c5363f57",
-        "_internal/scripts/core/nong_hoi_manager.pyd": "c2c73e20c4cb598ad21a8021273675aa591ef3bc99c9df8e0d4096c7bb7947af",
-        "_internal/scripts/core/nong_hoi_zalo_interactive.pyd": "6c3df59479fa22a634a3b3f1691a67ba5a947bdbf7bd473d7e3d849bfb3b86dd",
+        "_internal/scripts/core/nong_hoi_manager.pyd": "fca1153a2ee05da092d41a0069f158cd901462c93ee14349b4d30c00d983c1da",
+        "_internal/scripts/core/nong_hoi_zalo_interactive.pyd": "dd9b0db08b5c0bbc28e8e7b9952d33b49dff163558342302c8714db3efcd4dd5",
         "_internal/scripts/core/nong_hoi_zalo_notifier.pyd": "d89a44feaf505549c4f3149f430155c672f9a0dec45ccd2aa7beff38cc8ebcbf",
         "_internal/scripts/core/private_scripts_manager.pyd": "4c458a116c11b194b58b634448b3d912d5bd79b95283562cf29b7cdb94715657",
         "_internal/scripts/core/ram_agent_manager.pyd": "3010240f6ef3d774228460d4a36c26048cf9c5f341a153b30602d07e046d4c1d",
@@ -1727,5 +1727,5 @@
         "pic/yes_ban_tom.png": "007bd95fe6c29155e4f11a3ffa3aa551dd1319b48811ffb1589e96d71f3bed48",
         "radio.png": "522b8fd4c49d00bf0a1cca5f59df4fea1e59cc8495f1f6d9beeab846c3873e7b"
     },
-    "release_sig": "d4c2c905f738e0ae05ffedd37b12623cb5bff0308512e373b1d15d641833bdbf6408c4ca506d27eb4cf95c4e04490682901a523931f9f89ee7a118e967484903"
+    "release_sig": "7ffa2f76fc0a93ca77d059a1346d568aed8fe202a2684c4671fdf70bc8d93f4c4512220006816ed27897ec82be10edd896f98429b7580656da61761d3791ca0f"
 }
