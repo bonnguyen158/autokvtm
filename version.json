@@ -1,6 +1,6 @@
 {
     "version": "1.4.5",
-    "build_time": 1798175028,
+    "build_time": 1798187308,
     "channel": "v2",
     "message": "Thêm các kịch bản:\n- 9 Sinh Tố Xoài (Không trồng cây)\n- 9 Nước Nho (Không trồng cây)\n- 9 Nước Việt Quất (Không trồng cây)\n- 9 Nước Dâu (Không trồng cây)\n- 9 Thơm Sấy (Không trồng cây)\n- 9 Xoài Sấy (Không trồng cây)\n- 9 Lài Sấy (Không trồng cây)\n- 9 Cúc Sấy (Không trồng cây)\n- 9 Hạt Sen (Không trồng cây)\n- 9 Nho Sấy (Không trồng cây)\n- 9 Hạt Hướng Dương (Không trồng cây)\n- 9 Việt Quất Sấy (Không trồng cây)",
     "runtime_pack": {
@@ -103,7 +103,7 @@
         "_internal/scripts/gui/components/config_modal_farm_panels.pyd": "d4c917772b03328e9693619f470a6744",
         "_internal/scripts/gui/components/config_modal_guild_panels.pyd": "3d14d88873e74d756753018a5992df8c",
         "_internal/scripts/gui/components/config_modal_shared.pyd": "2bd777c67341a7ccdb58a57a9b384519",
-        "_internal/scripts/gui/components/config_modal_trade_panels.pyd": "2bcef1db5049769505b3ee3500d8e0e1",
+        "_internal/scripts/gui/components/config_modal_trade_panels.pyd": "4567bcdefd74cc5eeb1adb25d4c2e860",
         "_internal/scripts/gui/components/custom_settings_modal.pyd": "284100d3d2113e0c35099a54646392e6",
         "_internal/scripts/gui/components/devtool_modal.pyd": "6ff45d77f545b662e4a3fc4e4cd604cb",
         "_internal/scripts/gui/components/log_viewer.pyd": "b59baa82a39e72cfd640a95d13e4169a",
@@ -971,7 +971,7 @@
         "_internal/scripts/gui/components/config_modal_farm_panels.pyd": "574ffa2b854e46b5b1367f76f7f6768b73811aa92c51ccb8c9e58dc4483953f4",
         "_internal/scripts/gui/components/config_modal_guild_panels.pyd": "94cc5bf293514adbce02aee555c873ac3ddb1de9922850061e90185de768da78",
         "_internal/scripts/gui/components/config_modal_shared.pyd": "b308725478eb5d38b7561d14b56aaf6d8350040777311c1919f9f66697161833",
-        "_internal/scripts/gui/components/config_modal_trade_panels.pyd": "0b3218dc5aa8546ea2293ba7deb817eb1a974e630b2c34e4a90d5857e4f694bf",
+        "_internal/scripts/gui/components/config_modal_trade_panels.pyd": "86ff6eec1cbbea4d7bf7a64e0c6815368777a10fe6d3c7d0779acf6213798d50",
         "_internal/scripts/gui/components/custom_settings_modal.pyd": "c8baf48cdc1cfb8f2f56f8e5895596fd3c74c8106fa19988fcedf463f34685b8",
         "_internal/scripts/gui/components/devtool_modal.pyd": "f0dc83f6c882ee50bd7143d9e402bfec1df34d0dddaeacb3283979fa05c16664",
         "_internal/scripts/gui/components/log_viewer.pyd": "99ffd11c740583f1098122984ad58c2f5349321306e2cdaad2d71ebc2d97d5c2",
@@ -1753,5 +1753,5 @@
         "pic/yes_ban_tom.png": "007bd95fe6c29155e4f11a3ffa3aa551dd1319b48811ffb1589e96d71f3bed48",
         "radio.png": "522b8fd4c49d00bf0a1cca5f59df4fea1e59cc8495f1f6d9beeab846c3873e7b"
     },
-    "release_sig": "dbc7942848961967ee14d42bbbb176e76ee567feb48caf5dcc2eda9704bcf9d2ebd7c801dd8bbb738f5e002bad0ebee4c45a9ed75e052fc089345cf192476700"
+    "release_sig": "e9779864b608b1236ad8288d216fb96266c4cb270c14115a8aeab4af96d5eb05985ef94f031a73bc645d38ce760f0ac29841ee3853bbeddbbe450de7e68ed106"
 }
