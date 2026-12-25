@@ -1,6 +1,6 @@
 {
     "version": "1.4.5",
-    "build_time": 1798174291,
+    "build_time": 1798175028,
     "channel": "v2",
     "message": "Thêm các kịch bản:\n- 9 Sinh Tố Xoài (Không trồng cây)\n- 9 Nước Nho (Không trồng cây)\n- 9 Nước Việt Quất (Không trồng cây)\n- 9 Nước Dâu (Không trồng cây)\n- 9 Thơm Sấy (Không trồng cây)\n- 9 Xoài Sấy (Không trồng cây)\n- 9 Lài Sấy (Không trồng cây)\n- 9 Cúc Sấy (Không trồng cây)\n- 9 Hạt Sen (Không trồng cây)\n- 9 Nho Sấy (Không trồng cây)\n- 9 Hạt Hướng Dương (Không trồng cây)\n- 9 Việt Quất Sấy (Không trồng cây)",
     "runtime_pack": {
@@ -65,7 +65,7 @@
         "_internal/scripts/core/release_verifier.pyd": "a183c40d57a4ea4c101b380942351fe7",
         "_internal/scripts/core/single_instance.pyd": "fddc230cebd7290f62a6046963ac47de",
         "_internal/scripts/core/startup_manager.pyd": "20d2c848eafeccf1ac265d464778a4fb",
-        "_internal/scripts/core/sx_khong_trong_cay_core.pyd": "4e2ec717dd3dcb7fe741d75742d9dff2",
+        "_internal/scripts/core/sx_khong_trong_cay_core.pyd": "acc2f6a439c8be8303ce2a2b12e75b8f",
         "_internal/scripts/core/sys_utils.pyd": "ca7d5f65e71f98ffd23e1ecedb2f3285",
         "_internal/scripts/core/thue_tom_manager.pyd": "1810d7dfa59aab8d238cf8a200e8dcc7",
         "_internal/scripts/core/trong_cay_tu_van.pyd": "dc50b83c8207194d4a86c24915b5f8d3",
@@ -933,7 +933,7 @@
         "_internal/scripts/core/release_verifier.pyd": "b64d727862801366bbc8cf75071fcbda2a2b10eaabda3663c026f342a1b0b958",
         "_internal/scripts/core/single_instance.pyd": "547f74f2f3e24b8023b4443243f4455639434b4853ea2ccfb7d1d7511539dce4",
         "_internal/scripts/core/startup_manager.pyd": "23483169978b3a5aecd9c8e6bf1efea60aaebd9396dbfd6b0d15ca845e20e2db",
-        "_internal/scripts/core/sx_khong_trong_cay_core.pyd": "5d211d95ab9dd9ac246dd5b4f5b13d311a492b3bf79f5c2f6c0b749fe7064678",
+        "_internal/scripts/core/sx_khong_trong_cay_core.pyd": "66f46b49ad165a076ce32c19c17bab63c3a8fdac770d319233cb54752e1b0025",
         "_internal/scripts/core/sys_utils.pyd": "b26e396f5527f49ca6a8b7fd2d78389c62977b5363ac82e32214f5f54fc2aff3",
         "_internal/scripts/core/thue_tom_manager.pyd": "c96da29663ba38c765326b065b5e493ca40daa3dd5fe84daab59146a12004de8",
         "_internal/scripts/core/trong_cay_tu_van.pyd": "3abc841675808c3ebc58ec11fa0ca9f4697712f3dce8fe3b23e1efaa53b8a5eb",
@@ -1753,5 +1753,5 @@
         "pic/yes_ban_tom.png": "007bd95fe6c29155e4f11a3ffa3aa551dd1319b48811ffb1589e96d71f3bed48",
         "radio.png": "522b8fd4c49d00bf0a1cca5f59df4fea1e59cc8495f1f6d9beeab846c3873e7b"
     },
-    "release_sig": "6fa2304574dc65f97c4317cff325219ea63a92ee9eb73e85d0f2cb32688563ee713457419afe5d818d3fdda3ff750cc4e8f251f6483ce0f6625227b5046c8c0e"
+    "release_sig": "dbc7942848961967ee14d42bbbb176e76ee567feb48caf5dcc2eda9704bcf9d2ebd7c801dd8bbb738f5e002bad0ebee4c45a9ed75e052fc089345cf192476700"
 }
