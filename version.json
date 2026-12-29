@@ -1,6 +1,6 @@
 {
     "version": "1.4.7",
-    "build_time": 1798536994,
+    "build_time": 1798541662,
     "channel": "v2",
     "message": "- Update tính năng mới kịch bản nâng cấp chậu\n- Thêm kịch bản 9 Vải Xanh Lá + 9 Nước Hoa Chanh",
     "runtime_pack": {
@@ -31,7 +31,7 @@
         "_internal/scripts/core/bot_core.pyd": "6f2cfda3629dd7fbe6a3160c4c794281",
         "_internal/scripts/core/bot_device.pyd": "8bdc9051a4b4b263c4090ca1f2879c7f",
         "_internal/scripts/core/bot_friend_shop.pyd": "d675c1cd2c57d588a621f7b9d6da435e",
-        "_internal/scripts/core/bot_nav.pyd": "8b4d0a367249cca0bb0fa5a243d0ef3b",
+        "_internal/scripts/core/bot_nav.pyd": "f5b4d94cb939f487ee216760eae39cb6",
         "_internal/scripts/core/bot_plant.pyd": "57f83f88db16b8b0b34d1f8aa8aca4f4",
         "_internal/scripts/core/bot_pot_decor.pyd": "7f8c542c09d62dc08182c8c1ae4bac5d",
         "_internal/scripts/core/bot_produce.pyd": "f1cb95526ba5439006b464608a9147be",
@@ -50,7 +50,7 @@
         "_internal/scripts/core/event2027_manager.pyd": "ecb89629ca5c935de08d20bc1c1c8b57",
         "_internal/scripts/core/game_ws_bridge.pyd": "f17b45594a46a9edacbbfa589cc19a47",
         "_internal/scripts/core/giao_cu_manager.pyd": "6ca772b4debdc327e06b87c6d2d056e3",
-        "_internal/scripts/core/giao_don_cu_manager.pyd": "4438925e21c63f6154a1d80cf16fb712",
+        "_internal/scripts/core/giao_don_cu_manager.pyd": "83bfc22d165e8cd61faa03a56acfabf7",
         "_internal/scripts/core/gui_core_scripts.pyd": "3e2f6038cdaab262a00a36dc1d47398f",
         "_internal/scripts/core/khinh_khi_cau_manager.pyd": "37e1c2a23d6b20b5581a1f6ac679eedb",
         "_internal/scripts/core/lac_da_ba_tu_manager.pyd": "176ab051ef3135f24e507d3c8563e020",
@@ -76,7 +76,7 @@
         "_internal/scripts/core/ws_nav.pyd": "f7e64ba7315566b557073ac65604cd13",
         "_internal/scripts/core/ws_plant.pyd": "abf9dfa163971a7c5953bf0c9b5feced",
         "_internal/scripts/core/ws_pot_decor.pyd": "ed768fb8b201f8470e25c0a39599e59d",
-        "_internal/scripts/core/ws_produce.pyd": "f054ddafcda2e4e37a20cdbcf1823ca4",
+        "_internal/scripts/core/ws_produce.pyd": "d9264c8edb15c6d3b118f0107d938d32",
         "_internal/scripts/core/ws_shop.pyd": "3cb1b8e892e606a8c99a97936757e93b",
         "_internal/scripts/core/ws_storage.pyd": "a5920a5970e3b9819b220e2c6130e071",
         "_internal/scripts/core/ws_transport.pyd": "1ab4234bbcb78ae163eae35f8cef61b7",
@@ -1163,7 +1163,7 @@
         "_internal/scripts/core/bot_core.pyd": "98caa2628df115be2ebffc070ac9de7d735a1738655932ef8edc71ba38b1007b",
         "_internal/scripts/core/bot_device.pyd": "0892f66077d0f2e5f029e3a640d373e1b115116ba2917c7352aea94d85ff4729",
         "_internal/scripts/core/bot_friend_shop.pyd": "aeeae6eb419561ce615cd014d89e6b22a700bc97fccb7b159f47f5c2fbeaaff1",
-        "_internal/scripts/core/bot_nav.pyd": "aab8ee4b141e015d7eeb201789e3d99edfef3b3c10af5cebb7a1e000629e4abb",
+        "_internal/scripts/core/bot_nav.pyd": "c97928d6aca170028618e94088b2e22a1b34b78ef5074cd50c8d79e6a98f6e29",
         "_internal/scripts/core/bot_plant.pyd": "6f0bb5b5c0ae8ef6789a35770e0cec0eac93a2d4141ba478f889d9110d2d7e1a",
         "_internal/scripts/core/bot_pot_decor.pyd": "5a30dc90a109b919f63fa9c66b706039f08834a836525780fac9bf024d5d1eae",
         "_internal/scripts/core/bot_produce.pyd": "126beeb548fd16d737bf8df3d5e683ace1a2b263651fd8c1edfed5f9f466054d",
@@ -1182,7 +1182,7 @@
         "_internal/scripts/core/event2027_manager.pyd": "cd66a53863ac8f05af4ca0c994cd3bf83da70ed9e3bc0043df95b95e326dafdd",
         "_internal/scripts/core/game_ws_bridge.pyd": "084ab4322b608bdcc4c9b11a922e2ea3fa47f8d74c95e2c5f78fc0082daeb47d",
         "_internal/scripts/core/giao_cu_manager.pyd": "516918bdd8f69f4dd844be5f96ca1bd2778ce933532fec5c0d9af90666ed36e2",
-        "_internal/scripts/core/giao_don_cu_manager.pyd": "6dd126ab0394606787874c47b3a4ac35d8642c1216592b481ad90a3e2ea0e174",
+        "_internal/scripts/core/giao_don_cu_manager.pyd": "bf77ef84856eeda606352544fc92c34086e7d96ed7b0af196e877a171d34f242",
         "_internal/scripts/core/gui_core_scripts.pyd": "0e970a2a6fc6f5766c02b90799cb02959125aa98cbcc56b229086ac2e7b90e6f",
         "_internal/scripts/core/khinh_khi_cau_manager.pyd": "38a3bb371ab0c77460c0405786a250f33e68e8e107fe0ef1e11c280311022573",
         "_internal/scripts/core/lac_da_ba_tu_manager.pyd": "1df233f38a17e2a7c350fe7531b1ca476a12b533f93318889ad8ba913cb36fca",
@@ -1208,7 +1208,7 @@
         "_internal/scripts/core/ws_nav.pyd": "04830bd8774f07ecaf93c92b32e4393aa3e085dd6e081e33ba17cd434c90a83a",
         "_internal/scripts/core/ws_plant.pyd": "71b980714e7fe62a8676a688edcce8d7efd09f03ab460764b9e76d25b0da9ff0",
         "_internal/scripts/core/ws_pot_decor.pyd": "62d30bf9a222491403fdab4aa16bd7e4548e7024792b3c7be3bbf6c03459cc5d",
-        "_internal/scripts/core/ws_produce.pyd": "446dee6d227d463bd16317b080d1be33abfe5ccfd9de1e1adae07e97507649a6",
+        "_internal/scripts/core/ws_produce.pyd": "e3a8fc51f45cc4401dc201fbddf0cd8bc59b6ff7ccd359b92aa1703d42aec62c",
         "_internal/scripts/core/ws_shop.pyd": "9279d7466584fe256d115ddf8a5424388f2d68dae18fdaab58606dabd0219bef",
         "_internal/scripts/core/ws_storage.pyd": "72d3a1a2feb8b1380339a089142d702ddd257b41a6de28b10732382bcd7f35e4",
         "_internal/scripts/core/ws_transport.pyd": "2dcad73332d6080e6fc404f9068469cba7db3d9ac76094445b236a7f44dcd7a5",
@@ -2281,5 +2281,5 @@
         "pic/yes_ban_tom.png": "007bd95fe6c29155e4f11a3ffa3aa551dd1319b48811ffb1589e96d71f3bed48",
         "radio.png": "522b8fd4c49d00bf0a1cca5f59df4fea1e59cc8495f1f6d9beeab846c3873e7b"
     },
-    "release_sig": "d41cc4241a02043a834808f2d9417a182e6c2ca55b82331e034cf16e12a64b7a607dbd620cb7f05154b9b2c73bb8213c7fd1b4ebbfc68d56293d022175f5d702"
+    "release_sig": "88abb676e4b7c6ae0ee474059c95dbee2512f029725ddf523c0e421f7e7c56e7350e9d46596d99d841d3f3bf31d755cc2162993cfa1980f09915e4fe091f6b0b"
 }
